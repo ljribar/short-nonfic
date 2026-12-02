@@ -1,6 +1,6 @@
 # Vibe Coding — Paperback Back Cover
 
-**Book:** Vibe Coding for Beginners — Build Your First Real App in a Weekend — No CS Degree Required
+**Book:** Vibe Coding — Build Your First Real App in a Weekend — No CS Degree Required
 **Author:** L J Ribar
 **Trim:** 6 x 9 in, paperback
 **Front cover:** Option B, teal-and-yellow building blocks — final choice, confirmed 1 Dec 2026

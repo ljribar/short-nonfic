@@ -20,16 +20,16 @@ All facts use only verified facts from the manuscripts and the KDP listing pack.
 
 Two practical books, written by a developer with 45 years in software who is still building things — and still looking for work himself.
 
-*Vibe Coding for Beginners* is for people who have never written code and want a working app by Sunday night. *Starting Over at 50+* is for people aged 50 to 70 who have been laid off, retired early, or limited by health, and want part-time, remote, or fractional work that actually fits.
+*Vibe Coding* is for people who have never written code and want a working app by Sunday night. *Starting Over at 50+* is for people aged 50 to 70 who have been laid off, retired early, or limited by health, and want part-time, remote, or fractional work that actually fits.
 
 Both books are short, plain-spoken, and built around checklists and templates you can use while you work — not theory, and not hype.
 
 ---
 
-# Book 1 — Vibe Coding for Beginners
+# Book 1 — Vibe Coding
 
 **Page slug if used on its own:** `ljribar.com/vibe-coding`
-**SEO title:** Vibe Coding for Beginners — Build Your First Real App in a Weekend
+**SEO title:** Vibe Coding — Build Your First Real App in a Weekend
 **SEO meta description (154 characters):** No CS degree required. Describe your idea, build a working app in a weekend, and keep it working — with AI, and a clear process.
 
 **Cover image:** `covers/vibe-coding-option-b-building-blocks.webp` — teal-and-yellow building blocks, final choice
@@ -41,7 +41,7 @@ You don't need to learn to code. You need to learn to describe what you want.
 
 You have an idea for a small, useful app — for your business, your classroom, or your own life. You tried an AI tool, got a page that looked finished and didn't work, and gave up.
 
-*Vibe Coding for Beginners* shows you the rest of the job: how to pick a project small enough to finish in a weekend, describe it so the AI builds the right thing, test it like a real user, fix what goes wrong, and put it online safely.
+*Vibe Coding* shows you the rest of the job: how to pick a project small enough to finish in a weekend, describe it so the AI builds the right thing, test it like a real user, fix what goes wrong, and put it online safely.
 
 No computer science degree. No code to memorise. Just a clear process, three practical project tracks, and checklists you can use while you build.
 
@@ -86,7 +86,7 @@ Three practical project tracks run through the book: a client tracker, a book co
 
 ## About the author — short version for this book
 
-L J Ribar has worked as a developer for 45 years. He founded Picasso Software Group, where he built systems handling more than 70,000 orders a day. His recent work is in C#, from 2014 to 2025, with Python and .NET. He writes for people who want to build real software without first becoming professional programmers.
+L J Ribar has been writing software for 45 years. He has an M.S. in Computer Science, wrote nine computer science books for McGraw-Hill, and founded Picasso Software Group, which Fortna acquired in 2003. One system his team built there, for the VA's mail-order pharmacy, handled more than 70,000 orders a day. These days he consults under the name Programmer10K. He writes for people who want to build real software without first becoming professional programmers.
 
 ## FAQ — Vibe Coding
 
@@ -174,7 +174,7 @@ Templates included: a skills inventory, a translation table for old titles into 
 
 ## About the author — short version for this book
 
-L J Ribar has worked as a developer for 45 years. He founded Picasso Software Group, where he built systems handling more than 70,000 orders a day. His recent work is in C#, from 2014 to 2025, with Python and .NET. He is now making a career change himself, looking for 20–24 hours a week of remote work after knee surgery, and this book is the playbook he is using.
+L J Ribar has been writing software for 45 years. He has an M.S. in Computer Science, wrote nine computer science books for McGraw-Hill, and founded Picasso Software Group, which Fortna acquired in 2003. One system his team built there, for the VA's mail-order pharmacy, handled more than 70,000 orders a day. These days he consults under the name Programmer10K. He's now making a career change himself, looking for 20–24 hours a week of remote work after knee surgery, and this book is the playbook he's using.
 
 ## FAQ — Starting Over at 50+
 
@@ -209,7 +209,7 @@ The SEO titles and meta descriptions for each book are listed at the top of each
 
 # Shared "About the author" — for the bottom of the Books page
 
-L J Ribar has worked as a developer for 45 years, writing software since 1983. He founded Picasso Software Group, acquired by Fortna in 2003, where he built systems handling more than 70,000 orders a day. His recent work is in C#, from 2014 to 2025, with Python and .NET. He is the author of nine computer science books, including *TopSpeed C Made Easy* (1990) and *The C DiskTutor* (1991).
+L J Ribar has been writing software for 45 years. He has an M.S. in Computer Science and wrote nine computer science books for McGraw-Hill, among them *TopSpeed C Made Easy* (1990) and *The C DiskTutor* (1991). He founded Picasso Software Group, which Fortna acquired in 2003. One system his team built there, for the VA's mail-order pharmacy, handled more than 70,000 orders a day. These days he consults under the name Programmer10K.
 
 He lives in Poynette, Wisconsin.
 

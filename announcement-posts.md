@@ -33,7 +33,7 @@ So I wrote two books about it. They're coming soon, and I wanted to tell you abo
 
 ---
 
-## Book 1: Vibe Coding for Beginners
+## Book 1: Vibe Coding
 
 *Build Your First Real App in a Weekend — No CS Degree Required*
 
@@ -105,7 +105,7 @@ Thank you for reading. I'll be back with the launch dates.
 
 After 45 years in software, I'm announcing two new books — and both of them come out of what I'm doing right now.
 
-**Vibe Coding for Beginners** — *Build Your First Real App in a Weekend — No CS Degree Required.* For non-developers, small business owners, writers, teachers, and retirees who have an idea for an app. You don't need to learn to code. You need to learn to describe what you want.
+**Vibe Coding** — *Build Your First Real App in a Weekend — No CS Degree Required.* For non-developers, small business owners, writers, teachers, and retirees who have an idea for an app. You don't need to learn to code. You need to learn to describe what you want.
 
 **Starting Over at 50+** — *The Playbook for a Second Career That Actually Fits.* A practical 90-day plan for part-time, remote, and fractional work after 50. This one is the playbook I'm using myself, looking for 20–24 hours a week of remote work after knee surgery.
 
@@ -127,7 +127,7 @@ They're coming soon — I'll share the launch notice there first. If either book
 
 I've got some news — I'm announcing two new books, and they're both coming soon.
 
-The first is **Vibe Coding for Beginners** — how to build your first real app in a weekend, with no computer science degree and no code to memorise. If you've ever had an idea for a small, useful app and thought "I could never build that," this one is for you.
+The first is **Vibe Coding** — how to build your first real app in a weekend, with no computer science degree and no code to memorise. If you've ever had an idea for a small, useful app and thought "I could never build that," this one is for you.
 
 The second is **Starting Over at 50+** — a practical 90-day playbook for finding part-time, remote work that actually fits, after 50. This one is the playbook I'm using myself right now.
 

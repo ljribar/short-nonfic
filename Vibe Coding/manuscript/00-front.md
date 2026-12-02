@@ -8,7 +8,7 @@
 
 You don't need to know how to code to build something useful with AI. You do need to know how to describe what you want, how to tell when the result is wrong, and how to keep going when it breaks. That's what this book is about.
 
-I've been writing software for 45 years. I have an M.S. in Computer Science, I've written nine computer science books for McGraw-Hill, and I founded Picasso Software Group, which Fortna acquired in 2003. One system we built there, for the VA's mail-order pharmacy, handled more than 70,000 orders a day. These days I consult under the name Programmer 10K. They say it takes 10,000 hours to become an expert at something. I've put in 10,000 days. In all that time, I've watched more good ideas die because the software got in the way than for any other reason.
+I've been writing software for 45 years. I have an M.S. in Computer Science, I've written nine computer science books for McGraw-Hill, and I founded Picasso Software Group, which Fortna acquired in 2003. One system we built there, for the VA's mail-order pharmacy, handled more than 70,000 orders a day. These days I consult under the name Programmer10K. They say it takes 10,000 hours to become an expert at something. I've put in 10,000 days. In all that time, I've watched more good ideas die because the software got in the way than for any other reason.
 
 Vibe coding changes that, if you use it right. It won't do your thinking for you. It'll do your typing, and for most people the typing was always the wall.
 

@@ -1,7 +1,7 @@
 # Audio Plan — Starting Over at 50+
 
 **Book:** Starting Over at 50+: The Playbook for a Second Career That Actually Fits — Part-Time, Remote, and Fractional Work After 50
-**Author / narrator (recommended):** L. J. Ribar, narrating himself
+**Author / narrator (recommended):** L J Ribar, narrating himself
 **Prepared:** 1 December 2026
 **Status:** Plan only. Do not start recording until the ebook is live on Amazon and the manuscript is final — see "Before you record" below.
 
@@ -76,8 +76,8 @@ Each file must start by saying its section, e.g. "Chapter 1". File names must ca
 
 **Title:** Starting Over at 50+
 **Subtitle:** The Playbook for a Second Career That Actually Fits — Part-Time, Remote, and Fractional Work After 50
-**Author:** L. J. Ribar
-**Narrator:** L. J. Ribar
+**Author:** L J Ribar
+**Narrator:** L J Ribar
 **Length:** About 5 hours 15 minutes (confirm the exact finished length after mastering)
 **Publisher:** Wine Glass Press
 **Unabridged / abridged:** Unabridged — if you record the appendices in full, as recommended above. If you skip them, change this to Abridged.
@@ -86,7 +86,7 @@ Each file must start by saying its section, e.g. "Chapter 1". File names must ca
 
 Starting over at 50 or older does not mean starting at the bottom — it means translating what you already know into work that fits the life you have now.
 
-In *Starting Over at 50+*, L. J. Ribar, a developer with 45 years in software who is making that change himself and looking for 20–24 hours a week of remote work after knee surgery, gives readers aged 50 to 70 who have been laid off, retired early, or limited by health a practical 90-day plan: audit the skills, proof, and stories behind your old job titles, choose one of three or four realistic new lanes, rebuild a CV and LinkedIn profile that sell your experience instead of dating you, and build a one-page portfolio of proof.
+In *Starting Over at 50+*, L J Ribar, a developer with 45 years in software who is making that change himself and looking for 20–24 hours a week of remote work after knee surgery, gives readers aged 50 to 70 who have been laid off, retired early, or limited by health a practical 90-day plan: audit the skills, proof, and stories behind your old job titles, choose one of three or four realistic new lanes, rebuild a CV and LinkedIn profile that sell your experience instead of dating you, and build a one-page portfolio of proof.
 
 You will get templates for a skills inventory, a translation table for old titles into modern language, and a 90-day checklist, plus straight guidance on where to look for part-time, remote, and fractional roles, how to handle interviews, age, salary, and health questions, and how to negotiate hours and pay. This is not a hustle book and it does not promise a new career in three months of coding — it is a clear, honest playbook for finding work that fits, without pretending you are 28.
 
@@ -114,7 +114,7 @@ Audible listeners get a companion PDF with the audiobook. Build it from the manu
 
 Contents, in order:
 
-1. **Cover page** — book title, subtitle, author, "Companion PDF for the audiobook, narrated by L. J. Ribar"
+1. **Cover page** — book title, subtitle, author, "Companion PDF for the audiobook, narrated by L J Ribar"
 2. **How to use this PDF** — one paragraph: "Listen first, then use this PDF to do the work. Everything in here is also in the ebook and paperback."
 3. **Chapter 1 — Skills, Proof, and Stories inventory worksheet** — the blank worksheet from Chapter 1
 4. **Chapter 3 — Lane-scoring table** — blank scoring table, plus L.'s four example lanes as a worked example (part-time remote .NET developer; fractional technology adviser; short contract fixing .NET systems; project training work)
@@ -122,10 +122,10 @@ Contents, in order:
 6. **Chapter 7 — Translation Table** — blank table, plus 2–3 worked examples from the chapter
 7. **Chapter 6 — One-page portfolio of proof** — template / checklist
 8. **Appendix — 90-Day Checklist** — the full checklist from the end of Part 3, in full
-9. **Appendix A — Full Sample CV** — L. J. Ribar's revised CV, in full
+9. **Appendix A — Full Sample CV** — L J Ribar's revised CV, in full
 10. **Appendix B — Full Sample Cover Letter** — the full sample letter for a part-time remote Senior .NET / C# role, in full, with the bracketed notes removed (listeners have already heard the notes in the audio — the PDF is the clean letter)
 11. **Chapter 13 — AI job-search prompts** — the three copy-paste prompts and the reusable prompt template from Chapter 13
-12. **Last page** — "Also by L. J. Ribar — Vibe Coding for Beginners" — the crossover page from the back of the book, with prices and ljribar.com/books
+12. **Last page** — "Also by L J Ribar — Vibe Coding" — the crossover page from the back of the book, with prices and ljribar.com/books
 
 **Format:** PDF, A4 or US Letter, readable on a phone. Keep the CV and cover letter in a clean, readable font — do not shrink them to fit one page. Page numbers and a contents page at the front.
 
@@ -147,7 +147,7 @@ I'd like to ask you about a new audiobook: my nonfiction book *Starting Over at 
 
 A few specifics:
 
-- **Narrator:** me, L. J. Ribar. My name is pronounced **RYE-barr, not REE-bar** — please check that in the first file, as we had the issue with the dedication on the last book.
+- **Narrator:** me, L J Ribar. My name is pronounced **RYE-barr, not REE-bar** — please check that in the first file, as we had the issue with the dedication on the last book.
 - **Files:** one MP3 file per chapter / section, plus separate opening and closing credits files. About 15 files in total (front matter, Chapters 1–13, Appendix A, Appendix B, credits).
 - **ACX spec:** MP3, 192 kbps or higher, constant bit rate, 44.1 kHz, RMS between −23 dB and −18 dB, peaks no higher than −3 dB, noise floor below −60 dB RMS, 1–5 seconds of room tone at the start and end of each file, all files the same channel format.
 - **Companion PDF:** I will supply the PDF separately — you don't need to build it, just confirm the audio refers to it correctly at the start of Appendix A.
