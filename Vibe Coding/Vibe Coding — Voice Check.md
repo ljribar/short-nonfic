@@ -4,6 +4,8 @@
 
 Every quoted passage below was checked against the chapter text, so each "Current" line can be found word for word with a search. Nothing in the manuscript has been changed by this check. Rewrites keep every fact, number and name as written.
 
+> **Status: complete (December 2, 2026).** Every finding below has been worked through with L J, chapter by chapter, and the agreed edits are in the manuscript (some suggestions were adjusted or skipped; see the git history for exact changes). Still open: the eight true stories in section 2, and L J's read-aloud of Chapter 1. Both facts in section 3 are settled: the gardener's first version now includes a phone number, and the byline is "L J Ribar."
+
 ## Summary
 
 - **22 plain errors** to fix regardless of voice (section 1): 7 contraction slips from the contractions pass, and 15 Britishisms.
