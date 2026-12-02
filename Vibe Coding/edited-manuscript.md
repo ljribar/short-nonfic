@@ -199,13 +199,13 @@ Don't worry about getting it perfect. Don't worry about whether it is "a good en
 
 ## Picking a Project Small Enough to Finish
 
-Most vibe coding projects don't fail because the AI is bad. They fail because the project was too big.
+What kills most first vibe coding projects? In my experience, it's the size of the project, not the AI.
 
-I've seen this my whole career, long before AI. Someone has a good idea, and they try to build the whole thing at once: the customer system *and* the invoicing *and* the website *and* the email reminders *and* the reports. Three weeks later, nothing works, and they give up, not because they couldn't build it, but because they tried to build five things and finished none of them.
+I've seen this my whole career, long before AI. Someone has a good idea, and they try to build the whole thing at once: the customer system *and* the invoicing *and* the website *and* the email reminders *and* the reports. Three weeks later nothing works, and they quit. They could have built any one of those pieces. They tried to build all five and finished none.
 
 The rule for your first project is simple: **small enough to finish in a weekend, useful enough to matter on Monday.**
 
-That's not a compromise. It's a strategy. A small finished tool teaches you the whole loop — describe, try, fix, share — and gives you something real to use. A big unfinished tool teaches you only frustration.
+A small finished tool takes you through the whole loop from Chapter 1 and leaves you with something you'll use on Monday. A big unfinished one leaves you with nothing to use.
 
 ### The test: can you finish it in a weekend?
 
@@ -216,7 +216,7 @@ Before you commit to a project, ask these four questions. If the answer to any o
 "It's a complete business management platform with CRM, invoicing, scheduling, marketing automation, and analytics." Too big. That's five projects wearing a trench coat.
 
 **2. Does it do one job?**
-One job, done well, beats five jobs done badly. Your first app should have one main job. It can have a few supporting details — a client tracker needs names and notes, obviously — but it shouldn't also be a booking system and a payment system.
+ Your first app should have one main job. It can have a few supporting details — a client tracker needs names and notes, obviously — but it shouldn't also be a booking system and a payment system.
 
 **3. Can I test it myself in five minutes?**
 If you can't try it out quickly — add a client, find a client, change a note — you won't know if it works. Pick something you can test with real examples from your own life, not made-up data.
@@ -228,7 +228,7 @@ If you can answer yes to all four, you have a good first project.
 
 ### The three project tracks
 
-You don't need to invent a project from nothing. Here are three tracks that work well for a first build. Pick the one closest to your life, and make it yours. Each one is designed to be finishable in a weekend, and each one teaches you the same skills.
+You don't need to invent a project from nothing. Here are three tracks that work well for a first build. Pick the one closest to your life, and make it yours. Each one fits in a weekend, and each one teaches you the same skills.
 
 ---
 
@@ -247,7 +247,7 @@ You don't need to invent a project from nothing. Here are three tracks that work
 
 **What it does *not* include (yet):** Invoicing. Payments. Automatic reminders. A public website. All of those are good ideas for version two. Version one is: you open it, you find the client, you know the story.
 
-**An example:** Let's go back to the gardener. Her first version had just four things per client: name, address, last visit date, and a notes box. The notes box did the real work: "Gate sticks, lift and push. Dog is friendly but jumps. Roses need pruning in March. Prefers Tuesday mornings."
+**An example:** Let's go back to the gardener. Her first version had just five things per client: name, phone number, address, last visit date, and a notes box. The notes box did the real work: "Gate sticks, lift and push. Dog is friendly but jumps. Roses need pruning in March. Prefers Tuesday mornings."
 
 She didn't need a fancy system. She needed to stop arriving at a house and realizing she had forgotten the gate sticks.
 
@@ -270,9 +270,9 @@ She didn't need a fancy system. She needed to stop arriving at a house and reali
 
 **What it does *not* include (yet):** Buying and selling. Lending tracking. Barcodes. A public catalog. Version one is: you can find it.
 
-**An example:** Picture a reader with a large collection of books — several thousand, spread across rooms, with duplicates she kept buying by accident. Her first version was simple: title, author, shelf, and "have I read it?" She added books a shelf at a time, ten minutes here and there. Within a month she could search before she bought a duplicate, and she stopped buying the same book twice.
+**An example:** Picture a reader with a large collection of books — several thousand, spread across rooms, with duplicates she kept buying by accident. Her first version was simple: title, author, shelf, and "have I read it?" She added books a shelf at a time, ten minutes here and there. Within a month she was checking the app before she bought anything, and the duplicates stopped.
 
-Notice what made it work: adding an item was fast. If adding a book had taken five minutes of form-filling, she would have stopped after the first shelf. Speed of entry matters more than fancy features.
+Notice what made it work: adding an item was fast. If adding a book had taken five minutes of form-filling, she would have stopped after the first shelf. Make adding things fast. That matters more than any feature you could add.
 
 **Make it yours:** A plant person might need "watering schedule, light needs, last repotted." A cook might need "recipe, source, last cooked, rating." A craftsperson might need "material, quantity left, project it's for." Start with the three or four fields you actually search by, and leave the rest for later.
 
@@ -293,7 +293,7 @@ Notice what made it work: adding an item was fast. If adding a book had taken fi
 
 **What it does *not* include (yet):** Taking payment. Automatic calendar syncing. Sending reminder texts. A public calendar showing your availability. Version one is: the request arrives in one place, and you can answer it.
 
-**An example:** Picture a small pottery studio that used to take class bookings by direct message. Messages got buried. People asked the same questions. The owner built a simple form: name, email, class, date, number of places. That was it. The requests arrived in a list. She replied to each one from the list, and marked it confirmed. She saved an hour a day, not because the form was clever, but because the requests stopped being scattered across three different inboxes.
+**An example:** Picture a small pottery studio that used to take class bookings by direct message. Messages got buried. People asked the same questions. The owner built a simple form: name, email, class, date, number of places. That was it. The requests arrived in a list. She replied to each one from the list, and marked it confirmed. The form wasn't clever. It just put every request in one place, and that saved her about an hour a day.
 
 **Make it yours:** A tutor might need "subject, level, preferred day." An event space rental might need "date, start time, end time, number of guests." A dog groomer might need "dog's name, breed, service wanted." The form should ask only what you need to answer the request. Every extra question is a reason for someone to give up halfway through.
 
@@ -301,7 +301,7 @@ Notice what made it work: adding an item was fast. If adding a book had taken fi
 
 ### Which track should you pick?
 
-Pick the one that solves a problem you already feel. Not the one that sounds most impressive. Not the one you think will impress other people.
+Pick the one that solves a problem you already have, not the one that would impress somebody else.
 
 Ask yourself:
 
@@ -311,7 +311,7 @@ Ask yourself:
 
 If two tracks feel close, pick the one with the fewest moving parts. A client tracker with four fields beats a booking form with payment, every time, for a first project.
 
-And if none of these three fits? That's fine. Use them as a pattern. Your project should look like one of them in shape: one job, one list of things, a page for each thing, a way to add and find things quickly. If your idea looks like that, it will probably work. If your idea looks like five of them at once, shrink it until it looks like one.
+And if none of these three fits, the section "What if none of the tracks quite fit?" below shows you how to adapt one.
 
 ### The "version one" promise
 
@@ -321,13 +321,13 @@ Write this down, because you'll need it when the AI starts offering you extra fe
 
 When you're building, the AI will suggest things. "Would you like me to add user accounts? Email notifications? A dashboard with charts?" It means well. Say no, for now. Write the idea in a notebook under the heading "Version 2" and keep building version one.
 
-Every feature you add before version one works is a feature that can break version one. Finish first. Improve second.
+Every feature you add before version one works is a feature that can break version one. Finish it, then improve it.
 
 Here's a good test for whether something belongs in version one: *If I removed this, would the app still do its one job?* If yes, it belongs in version two.
 
 ### Choosing your tool
 
-You need one AI tool to build with. You don't need the best one. You need one you'll actually open. Chapter 4 walks you through choosing in twenty minutes. For now, don't pay for anything, and don't worry about picking wrong: what you learn here works in any tool.
+You need one AI tool, and it doesn't have to be the best one, just one you'll actually open. Chapter 4 walks you through choosing in twenty minutes. For now, don't pay for anything, and don't worry about picking wrong: what you learn here works in any tool.
 
 ### What if none of the tracks quite fit?
 
@@ -339,7 +339,7 @@ First, keep the shape and change the details. A client tracker for a gardener an
 
 Second, if your idea is really two tracks at once, pick the one you need first. A dog groomer might want a booking form *and* a client tracker. That's two projects, not one. Build the tracker first, because that's the one you'll use every day, and add the booking form as version two, once the tracker works. The booking form will be easier to build then, because you'll already know how to describe things and test them.
 
-Third, watch out for the "it also needs to…" trap. "It tracks my clients, and it also needs to send invoices, and it also needs to remind me by text…" Every "also" is a second project hiding inside the first. Write each "also" on your version-two list, and keep version one to the single job you started with. You aren't saying no to those features. You're saying "not yet" — and "not yet" is how finished things get built.
+Third, watch out for the "it also needs to…" trap. "It tracks my clients, and it also needs to send invoices, and it also needs to remind me by text…" Every "also" is a second project hiding inside the first. Write each "also" on your version-two list, and keep version one to the single job you started with. You aren't saying no to those features, just not yet.
 
 If you're still unsure, describe your idea to a friend in one sentence, and watch their face. If they nod and say "oh, I see — like a list of your students with notes," you have a good project. If they frown and say "wait, what does it do again?" — shrink it until they nod.
 
@@ -352,7 +352,7 @@ If you're still unsure, describe your idea to a friend in one sentence, and watc
 - [ ] I've written down what's *not* in version one, under "Version 2."
 - [ ] I've picked one tool to build with, and I'm not going to switch tools mid-weekend.
 
-If you can't check off the first four, go back and shrink the project. Cut a feature. Cut two. A smaller finished app is worth more than a bigger unfinished one, every time.
+If you can't check off the first four, go back and shrink the project. Cut a feature. Cut two.
 
 ### Try this now
 
@@ -368,7 +368,7 @@ Take the answers you wrote at the end of Chapter 1, and turn them into a project
 
 Now read it out loud. Does it sound like something you could build in a weekend? Does it sound like something you would use on Monday? If yes, you have your project.
 
-If it still sounds too big, cross out the least important part and read it again. Keep crossing out until it sounds small and doable. That smaller version is your real project. The crossed-out parts aren't lost — they're version two, and they'll still be there when version one works.
+If it still sounds too big, cross out the least important part and read it again. Keep crossing out until it sounds small and doable. That smaller version is your real project. The crossed-out parts go on your version-two list.
 
 Bring this project statement to Chapter 3. That's where we turn it into words the AI can actually build from.
 
