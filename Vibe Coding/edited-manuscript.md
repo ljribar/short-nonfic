@@ -1577,7 +1577,7 @@ Now, let's make it safe to share.
 
 ## Putting It Online Safely — Logins, Data, and What Not to Expose
 
-This is the most important chapter in Part 3. It's also the shortest to act on, if you do it before you share anything.
+Say you've just finished your client tracker, and you're about to text the link to a friend. Stop there. This chapter is short to act on, if you do it before you share anything.
 
 Here's the problem, in plain words. When you built your app, you built it in your tool, in your account, where only you could see it. When you put it online — when you get a link you can send to someone else — it stops being only yours. The question is: who else can see it, and who else can change it?
 
@@ -1589,7 +1589,7 @@ Open your tool, go to your project, and ask the AI — in the same conversation 
 
 > "Who can see and change the information in this app? Is it private to me, or can anyone with the link see it? How do I make it private so only the people I choose can use it?"
 
-Then wait for the answer, and read it carefully. Don't skim it. You're looking for a plain answer to a plain question. If the answer is full of technical words you don't understand, ask again, in plain language:
+Then read the answer all the way through. You're looking for a plain answer to a plain question. If the answer is full of technical words you don't understand, ask again, in plain language:
 
 > "Please explain that in plain words. If I send this link to my friend, can she see my clients? Can she change them? Can someone who finds the link by accident see them?"
 
@@ -1601,7 +1601,7 @@ Keep asking until you can answer these three questions yourself, without looking
 
 Write the answers in your notebook. Not in the AI tool — in your notebook, where you'll find them in a month. Write the date, too. Tools change, and what's private today may have a new setting tomorrow. Your notebook is your record of what you decided, and why.
 
-If you can't get a clear answer from the AI, don't share the link. That's not being over-cautious. That's being sensible. An app that you can't explain the privacy of is an app you aren't ready to share yet.
+If you can't get a clear answer from the AI, don't share the link. If you can't explain who can see your app, you aren't ready to share it.
 
 ### The difference between "anyone with the link" and "only people I invite"
 
@@ -1615,7 +1615,7 @@ That's fine for some things. It's fine for a booking form, where you *want* anyo
 
 For your first app, here's the simple rule: **if the app contains other people's private information, don't use "anyone with the link" for the part where you see that information.**
 
-Let me make that concrete, for each track.
+For each of our three examples, that looks like this:
 
 **For the client tracker — the gardener:**
 Your client list contains real people's names, addresses, and phone numbers. Those people trust you with that information. They didn't agree to have it visible to anyone with a link.
@@ -1652,7 +1652,7 @@ Some information should never go into a first app, however convenient it would b
 
 **Don't put in passwords.** Not yours, not anyone else's. Not a password for your email, not a password for your bank, not the code for a client's alarm or a key safe. If a field asks for a password, stop, and ask yourself whether you really need it. For a first app, you almost certainly don't.
 
-**Don't put in full financial details.** No bank account numbers. No card numbers. No routing numbers. Your app isn't a bank, and it shouldn't hold bank information. If you need to take a payment, use a proper payment service, and keep the payment separate from your app. We'll talk about when to hire a real developer for that in Chapter 12. For now, leave payments out.
+**Don't put in full financial details.** No bank account numbers, card numbers or routing numbers. Your app isn't a bank, and it shouldn't hold bank information. If you need to take a payment, use a proper payment service, and keep the payment separate from your app. We'll talk about when to hire a real developer for that in Chapter 12. For now, leave payments out.
 
 **Don't put in alarm codes, key codes, or gate codes in plain text.** The gardener's notes might say "key under the third flowerpot" — and that's exactly the kind of useful note that shouldn't be visible to anyone but you. If your app is private to you, a note like that is fine, in the same way a note on your paper calendar is fine. If your app is shared with anyone else, take those details out. Ask yourself: if this list were printed out and left on a bus, what would I be embarrassed or worried about? Take that out, or make the list private.
 
@@ -1660,13 +1660,13 @@ Some information should never go into a first app, however convenient it would b
 
 **Don't put in medical or sensitive personal details.** Health notes, family problems, financial worries — the kind of things you might write in a private notebook — don't belong in an app you might share, and they don't belong in a booking form a stranger fills in. Keep your app to the job it was built for: names, dates, and the practical details you need to do the work.
 
-This isn't about being afraid of technology. It's about the same care you would take with a paper notebook. You wouldn't leave a notebook full of client addresses and key codes on a park bench. Don't leave the digital version where anyone can open it, either.
+Use the same care you'd take with a paper notebook. You wouldn't leave a notebook full of client addresses and key codes on a park bench. Don't leave the digital version where anyone can open it, either.
 
 ### Logins: do you need them?
 
-A login is a username and a password that lets someone into your app, and keeps everyone else out. It sounds like the answer to everything in this chapter. Sometimes it is. Sometimes it's more trouble than it's worth.
+A login is a username and a password that lets someone into your app, and keeps everyone else out. It sounds like the answer to everything in this chapter.
 
-Here's the honest answer for a first app: **you probably don't need logins yet.**
+For a first app, **you probably don't need logins yet.**
 
 If you're the only person who uses the list part of your app, you don't need a login for that part. Your account with the tool, the one you signed into to build the app, may already be keeping other people out. Don't assume it. Some tools give every app a preview link that anyone can open, sometimes by default. Check: open the link in a private browser window where you're not signed in, or ask someone else to try it. If they can see your list, it isn't private yet. A login would add a password to remember, a thing that can break, and a problem for you when you forget the password on a wet Tuesday morning at a client's house.
 
@@ -1678,7 +1678,7 @@ So, for version one: **no logins, unless the app can't work without them.** Keep
 
 If the AI suggests adding logins, say: "Thank you, but not yet. Please keep it simple for now. I'll ask for logins later, if I need them." That's the same sentence you used in Chapter 6, and it still works.
 
-One practical note: if you do ever add logins, don't use the same password you use for your email or your bank. Use a different password, write it down somewhere safe, not in the app itself, and tell the people who need it in person, or by a message you trust, not by posting it somewhere public. That sounds obvious, and it's the thing people get wrong most often.
+One practical note: if you do ever add logins, don't use the same password you use for your email or your bank. Use a different password, write it down somewhere safe, not in the app itself, and tell the people who need it in person, or by a message you trust, not by posting it somewhere public. It sounds obvious. People get it wrong all the time anyway.
 
 ### The share checklist — do this before you send any link
 
@@ -1699,17 +1699,17 @@ If you can check off all ten, share the link — to one person first. If you can
 
 The "one person first" rule matters. Send the link to one trusted person, ask them what they can see, and ask them to tell you if anything looks wrong. Then, when you're happy, share it more widely. That's how professionals launch things, too — we just call it something fancier. You can call it "trying it with one person first."
 
-### What to do if you have already shared a link you should not have
+### What to do if you've already shared a link you shouldn't have
 
 This happens. You shared a link, and then you realized the whole client list was visible, or a stranger could see other people's bookings. Don't panic. Do this, in order:
 
 1. **Stop sharing it.** Don't send it to anyone else.
 2. **Ask the AI, right away:** "Please make this app private immediately, so only I can see it. How do I turn off the link I already shared?" Do what it tells you, and check that the link no longer works by opening it in a private window, or asking a friend to try it.
 3. **If you can't turn it off, ask the AI to make a copy of the app that's private, and stop using the old link.** You may have to rebuild the sharing part, but that's better than leaving a public link live.
-4. **Tell the people whose information was visible, if it was.** This is uncomfortable, and it's the right thing to do. "I shared a link by mistake, and for a short time your name and phone number were visible to anyone with the link. I have turned it off now. I'm sorry." Most people will understand a mistake, honestly explained. They won't understand being kept in the dark.
+4. **Tell the people whose information was visible, if it was.** This is uncomfortable, and it's the right thing to do. "I shared a link by mistake, and for a short time your name and phone number were visible to anyone with the link. I've turned it off. I'm sorry." Most people will understand a mistake, honestly explained. They won't understand being kept in the dark.
 5. **Write down what happened, in your notebook, and what you'll do differently next time.** That note is what keeps the same mistake from happening again.
 
-You aren't the first person to do this, and you won't be the last. I've seen it happen in professional systems, with teams of people checking. What matters isn't that it never happens. What matters is that you notice it, fix it quickly, and tell the people affected.
+Plenty of people have done this. I've seen it happen in professional systems, with teams of people checking. What matters is that you notice it, fix it quickly, and tell the people affected.
 
 ### Try this now
 
