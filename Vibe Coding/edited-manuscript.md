@@ -1526,9 +1526,9 @@ Bring your phone, your notebook, and your app to Part 3. That's where we'll make
 
 You now have a first working version of your app. It saves. It does its one job. You've tested it like a real user, fixed what was wrong, and made it look decent and work on a phone.
 
-That's a real app. Not a demo. Not a picture of an app. A real app, built by you, in a weekend, without writing a line of code.
+That's a real app, and you built it in a weekend without writing a line of code.
 
-Take a moment to notice that. Show it to someone. Tell them, in one sentence, what it does. That's what you built.
+Use it for a few days before you share it widely. Part 3 is about doing that safely.
 
 ---
 
@@ -1538,11 +1538,11 @@ Take a moment to notice that. Show it to someone. Tell them, in one sentence, wh
 
 Part 1 was thinking. Part 2 was building. Part 3 is the part most beginners skip, and the part that matters most if anyone else is ever going to use what you built.
 
-Your app works. It saves. It does its one job, and it looks decent on a phone. Now we have to answer three questions that are easy to put off and hard to fix later:
+Your app saves, does its one job and looks decent on a phone. Now we have to answer three questions that are easy to put off and hard to fix later:
 
 Who can see it? Who can change it? And what happens when it breaks next week, when you've forgotten how you built it?
 
-None of those questions needs a technical answer. They need a plain answer, in words you understand, before you share a link with anyone. That's what this part is for.
+Each one needs a plain answer, in words you understand, before you share a link with anyone.
 
 The systems that caused the most trouble in my career weren't the ones that were badly built. They were the ones that were built quickly, shared quickly, and never written down, so when something went wrong six months later, nobody could remember how they worked, who could see them, or what to do next.
 
@@ -1556,18 +1556,18 @@ Keep your notebook close by for this part. You'll need it more here than anywher
 
 You have a real app. That's worth saying again, because it's easy to forget when you're looking at a list of small things still to fix.
 
-A real app is one that someone else can open, that remembers things, that does the job you built it for, and that you can explain in one sentence. Yours does that. The rest of this part is about keeping it that way.
+Someone else can open it, it remembers things, it does its one job, and you can explain it in one sentence. The rest of this part is about keeping it that way.
 
-Here's the shape of it:
+This is how Part 3 goes:
 
 - **Chapter 9:** Make it private, share it safely, and know what you're sharing.
 - **Chapter 10:** Let real people try it, without letting them break it, and without letting their feedback break you.
 - **Chapter 11:** Come back to it in a week, or a month, and fix it, even though you didn't write the code.
 - **Chapter 12:** Decide what's next — a better version, a second app, or a job for a real developer — and how to tell the difference.
 
-You don't have to do all of this in one day. Chapter 9 is the only one that has to come before you share your app with anyone. Chapters 10, 11, and 12 can wait until you have a real user, a real problem, or a real idea for what's next. But read them now, so you know they're there when you need them.
+You don't have to do all of this in one day. Chapter 9 is the only one that has to come before you share your app with anyone. Chapters 10, 11, and 12 can wait until you have a user, a problem, or an idea for what's next. But read them now, so you know they're there when you need them.
 
-A word about "shipping," because the word sounds bigger than it is. Shipping doesn't mean launching a business. It doesn't mean putting your app in an app store, or telling the world about it. It means this: one other person can open your app, do the job it was built for, and nothing bad happens. That's shipping. Everything else is optional.
+A word about "shipping," because the word sounds bigger than it is. To me, shipping means one other person can open your app, do the job it was built for, and nothing bad happens. No business launch, no app store, no announcement required.
 
 Now, let's make it safe to share.
 
