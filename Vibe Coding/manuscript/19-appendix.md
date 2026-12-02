@@ -34,7 +34,7 @@ Use this checklist at the end of the book, or at the end of any project, to chec
 
 - [ ] I asked the AI who can see and change the data, and I understand the answer in plain words.
 - [ ] I know whether the link is "anyone with the link" or "only people I invite," and I chose it on purpose.
-- [ ] The private list can only be seen by me (or by the people I invited by name).
+- [ ] Only I (or the people I invited by name) can see the private list.
 - [ ] A stranger filling out a form can't see other people's names, addresses, or contact details.
 - [ ] I haven't put passwords, bank details, alarm codes, or key codes in the app.
 - [ ] I removed test entries, and I did the save test again after the last change.
