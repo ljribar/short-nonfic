@@ -1322,13 +1322,13 @@ Bring your "it looks done but isn't" checklist, with your checkmarks and X's, to
 
 ## Making It Look Decent and Work on a Phone
 
-Your app works. It saves. It does its one job. Now we make it look decent — and, just as important, make it work well on a phone.
+Your app saves, and it does its one job. Now we make it look decent — and, just as important, make it work well on a phone.
 
-This isn't about making it beautiful, or making it look like a professional designer made it. It's about making it clear, readable, and easy to use, especially on a small screen, when you're standing up, outside, with one hand free.
+You're aiming for clear, readable and easy to use, especially on a small screen when you're standing outside with one hand free. Beautiful can wait.
 
 Most people will use your app on a phone, not on a computer. The gardener will use it at a client's house. The book collector will use it in front of a bookshelf. The pottery studio owner will check bookings while she's in the studio, with clay on her hands. If it doesn't work on a phone, it doesn't work where it matters.
 
-The good news is that making an app look decent is mostly about removing things, not adding things. Clear text, big enough buttons, enough space, and calm colors will take you most of the way there.
+Making an app look decent is mostly a matter of taking things out. Clear text, big enough buttons, enough space, and calm colors will take you most of the way there.
 
 ### What "looks decent" actually means
 
@@ -1340,8 +1340,6 @@ When people say an app "looks good," they usually mean one of these things, even
 - **It feels trustworthy.** It looks like something a real business would use, not something thrown together in five minutes.
 
 Notice what isn't on that list: fancy animations, bright colors, clever graphics, or a logo. None of those make an app easier to use. In fact, they often make it harder, because they distract from the job.
-
-Your aim for this chapter is simple: a clean, calm, readable app that works on a phone.
 
 ### The five rules of decent design
 
@@ -1369,17 +1367,15 @@ The same applies to "Save." When you're filling out a form, "Save" should be big
 
 **3. Leave space around things.**
 
-White space, empty space around text and buttons, isn't wasted space. It's what makes an app readable.
+White space, the empty space around text and buttons, is what makes an app readable.
 
 If everything is crammed together, your eye doesn't know where to look, and your finger doesn't know what to tap. If there's space around each item in a list, you can read the list quickly, and you can tap the right item without tapping the one next to it.
 
 Ask the AI: "Please leave plenty of space around each item in the list, and around the buttons, so it doesn't feel cramped on a phone."
 
-A good test: can you tap one item in the list without accidentally tapping the one above or below it? If not, there isn't enough space, or the items are too close together.
+A good test: can you tap one item in the list without accidentally tapping the one above or below it? If not, ask the AI for more space between them.
 
 **4. Use calm colors, and use them consistently.**
-
-You don't need a color scheme. You need calm colors, used consistently.
 
 Pick two or three colors that fit your business, and use them the same way every time. For example, the gardener might use greens and warm neutrals. The book collector might use warm browns and cream. The pottery studio might use soft blues and whites.
 
@@ -1387,13 +1383,13 @@ Ask the AI, in plain language: "Please use calm colors — greens and warm neutr
 
 And avoid these: bright red for anything that's not a warning, yellow text on a white background (it's hard to read), and more than three or four colors on one screen. If your app looks like a rainbow, it will feel chaotic, even if each color is nice on its own.
 
-Contrast matters more than color. Dark text on a light background is easiest to read. Light text on a dark background can work, but it's harder to get right. If in doubt, use dark text on a white or very light background. It's simple, and it works.
+Contrast matters more than color. Dark text on a light background is easiest to read. Light text on a dark background can work, but it's harder to get right. If in doubt, use dark text on a white or very light background.
 
 **5. Show the list first.**
 
 The thing you use most should be the first thing you see. Don't make the user click three times to get to it.
 
-For the client tracker, the list of clients should be the first thing you see when you open the app. Not a welcome screen. Not a dashboard. Not a menu. The list.
+For the client tracker, the list of clients should be the first thing you see when you open the app. Not a welcome screen, a dashboard or a menu, just the list.
 
 For the collection app, the list of items, with a search box at the top, should be first.
 
@@ -1401,7 +1397,7 @@ For the booking form, the list of bookings, in date order, should be first for t
 
 Ask the AI: "Please show the list first when I open the app. I don't want to click three times to get to the thing I use most."
 
-If your app opens with a welcome screen, a logo, or a menu, ask the AI to remove it, or to make the list the first thing you see. A welcome screen is a barrier. A list is a tool.
+If your app opens with a welcome screen, a logo, or a menu, ask the AI to remove it, or to make the list the first thing you see.
 
 ### Making it work on a phone
 
@@ -1447,7 +1443,7 @@ Here are some sentences you can use, word for word:
 - "Please show the list first. I don't want to click three times to get to the thing I use most."
 - "Please make everything fit on a phone screen without scrolling sideways."
 - "Please make the buttons big enough to tap easily on a phone, with enough space between them."
-- "Please make it look trustworthy and professional, like something a customer would be happy to use."
+- "Please make it look neat and consistent: the same font, the same button style and the same spacing on every screen."
 
 And here are some sentences to avoid, because they mean different things to different people:
 
@@ -1462,10 +1458,10 @@ If you like the look of another app, say *what* you like about it: "I like how t
 Here are the things that make a first app look worse, not better. Avoid them, at least for version one.
 
 **Don't add animations.**
-Moving things, fading things, sliding things — they look impressive in a demo, and they get annoying very quickly in real use. They also slow the app down, and they can make it harder to use. Ask the AI to remove any animations, unless there's a very good reason for them.
+Things that slide, fade and bounce look impressive in a demo and get old by the third day of real use. They also slow the app down, and they can make it harder to use. Ask the AI to remove any animations, unless there's a very good reason for them.
 
 **Don't add too many colors, fonts, or styles.**
-One font, in two or three sizes, is enough. Two or three calm colors are enough. If your app uses five different fonts and seven different colors, it will look chaotic, even if each one is nice on its own. Ask the AI to simplify it: "Please use one font throughout, and only two or three calm colors."
+One font, in two or three sizes, is enough. Two or three calm colors are enough. Five fonts and seven colors give you the rainbow problem from rule 4. Ask the AI to simplify it: "Please use one font throughout, and only two or three calm colors."
 
 **Don't add a logo, unless you already have one.**
 You don't need a logo for version one. A simple title — "Gardening Clients," "My Books," "Pottery Bookings" — is enough. A logo that the AI invents will look generic, and it will take up space that could be used for the list. Put a logo on your version-two list, if you want one.
@@ -1474,7 +1470,7 @@ You don't need a logo for version one. A simple title — "Gardening Clients," "
 A few icons can help — a magnifying glass for search, a plus sign for "Add" — but too many icons make an app harder to understand, not easier. If an icon isn't obvious, use words instead. "Add Client" is clearer than a plus sign on its own. "Search" is clearer than a magnifying glass on its own, for some people.
 
 **Don't make it look like a game.**
-Bright colors, badges, points, and celebrations might work for a game, but they don't work for a tool you use to run your business. Your app should feel calm, clear, and trustworthy. It should feel like a good notebook, not a slot machine.
+Bright colors, badges, points, and celebrations might work for a game, but they don't work for a tool you use to run your business. It should feel like a good notebook, not a slot machine.
 
 ### Per-track polish — what to check
 
@@ -1500,7 +1496,7 @@ Before you finish Part 2, go through this checklist, with your app open on your 
 - [ ] I can fill out a form on my phone, with one hand, without the keyboard covering what I'm typing.
 - [ ] I asked a friend to try it on their phone, and they could do the main job without me explaining it first.
 - [ ] There are no animations, no flashing, and nothing moving that doesn't need to move.
-- [ ] It looks trustworthy and professional, like something a customer would be happy to use.
+- [ ] It looks neat and consistent: the same font, buttons and spacing on every screen.
 
 If you can check off most of those, your app looks decent, and it works on a phone. That's version one, finished, or very close to it.
 
@@ -1512,7 +1508,7 @@ Open your app on your phone, right now, and do the main job, standing up, with o
 
 Add a real client, a real book, or a real booking. Find it again. Change it. Check that it saved.
 
-Write down, in your notebook, the three things that are hardest to do on a phone. Pick three, in order.
+Write down, in your notebook, the three things that are hardest to do on a phone, worst first.
 
 For example:
 
