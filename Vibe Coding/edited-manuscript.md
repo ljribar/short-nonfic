@@ -1737,9 +1737,9 @@ That note is your safety record. Bring it to Chapter 10. You'll need it when you
 
 Your app is private, or as private as it needs to be. You've shared it with one trusted person, and nothing bad happened. Now it's time to let real people try it, on purpose.
 
-This is the part of building that feels most personal, and therefore the part people avoid. You built something. You're proud of it, and you're also a little afraid that someone will say it's confusing, or ugly, or not useful. That fear is normal. It doesn't mean your app is bad. It means you care about it.
+This is the part of building that feels most personal, and therefore the part people avoid. You built something. You're proud of it, and you're also a little afraid that someone will say it's confusing, or ugly, or not useful. Everybody who builds anything feels that.
 
-Here's what I've learned: the feedback that stings a little is usually the feedback that helps most. The feedback that says "it's great" and nothing else helps least. Your job in this chapter is to ask for the first kind, and to hear it without defending your app.
+In my experience, the feedback that stings a little is usually the feedback that helps most. The feedback that says "it's great" and nothing else helps least. Your job in this chapter is to ask for the first kind, and to hear it without defending your app.
 
 And your other job, just as important, is to let people try your app without letting them break it. That means thinking, before you invite them in, about what they can change, what they can delete, and what happens if they do.
 
@@ -1754,7 +1754,7 @@ Pick someone kind, honest, and patient. A friend, a family member, a colleague w
 
 Watch what happens, if you can be there in person, or ask them to tell you what they did, step by step. Where did they hesitate? What did they click first? What did they expect to happen that didn't happen?
 
-Write it down. Don't fix anything yet. Just write it down.
+Write it down, and don't fix anything yet.
 
 **Three people: your real users.**
 Now pick three people who are actually like the people who will use the app. For the gardener, that might be three real clients, or three fellow gardeners. For the book collector, three friends who also collect books. For the pottery studio, three customers who have booked a class before.
@@ -1770,7 +1770,7 @@ Afterward, ask each of them the same three questions:
 Those three questions will tell you more than an hour of general chat about the app. Write down the answers, word for word if you can, in your notebook.
 
 **More people: only when the first three can do the job.**
-When your three real users can do the main job without you explaining it, and without anything breaking, then you can share it more widely. Not before. If you share it widely while it's still confusing, you'll get a lot of confused people, and a lot of feedback you can't act on, all at once. Slow is faster, here.
+When your three real users can do the main job without you explaining it, and without anything breaking, then you can share it more widely. Not before. If you share it widely while it's still confusing, you'll get a lot of confused people, and a lot of feedback you can't act on, all at once.
 
 ### How to ask for feedback that actually helps
 
@@ -1793,7 +1793,7 @@ People are polite. They won't tell you your app is confusing unless you ask them
 
 Then, and this is the hard part, don't argue with the answer. Don't say "Oh, but you just need to click there." If they couldn't find where to click, the app isn't clear enough. That's the feedback. Write it down. Thank them. Fix it later, when you aren't in the middle of watching them struggle.
 
-I've sat in rooms, more times than I can count, while someone tried to use a system I built and got stuck on something I thought was obvious. It's humbling, every time. It's also the most useful hour you'll spend on your app. The person who gets stuck isn't stupid. They're showing you where your app isn't clear. That's a gift.
+I've sat in rooms, more times than I can count, while someone tried to use a system I built and got stuck on something I thought was obvious. It's humbling, every time. It's also the most useful hour you'll spend on your app. The person who gets stuck is showing you exactly where your app isn't clear.
 
 ### How to protect your app while people try it
 
@@ -1805,9 +1805,9 @@ The safest way to let someone try your app is to let them try it with test entri
 If your tool lets you make a copy of the app for testing, use that. Call it "Test — Gardening Clients" or "Test — Book Collection," and share the copy, not the original. Then, when you've fixed the problems the testers found, you can make the same fixes in the original. That takes a little longer, and it's much safer.
 
 **Tell people what not to do.**
-This sounds obvious, and people forget it. When you send the link, say plainly: "Please don't delete anything except the test entry you add. Please don't change any real clients. If you see something that looks wrong, tell me, don't try to fix it yourself."
+People forget this one. When you send the link, say plainly: "Please don't delete anything except the test entry you add. Please don't change any real clients. If you see something that looks wrong, tell me, don't try to fix it yourself."
 
-Most people will respect that, if you say it clearly. If you don't say it, they'll assume they can do anything, and someone will delete something by accident. That's not their fault. That's yours, for not saying so.
+Most people will respect that, if you say it clearly. If you don't say it, they'll assume they can do anything, and someone will delete something by accident. That's on you, not them, for not saying so.
 
 **Check the app after each tester.**
 After each person has tried it, open the app yourself and check: is everything still there? Is anything missing? Is anything changed that shouldn't be? Do the save test again. If something is wrong, fix it before the next person tries it. Don't let a problem found by tester one confuse tester two, or you won't know which problem is which.
@@ -1824,7 +1824,7 @@ Write down, in your notebook, after each tester: who tried it, what they did, wh
 
 ### What to do with the feedback — the three piles
 
-After you have feedback from three people, you'll have a list of things to fix. Some of them will be easy. Some will be hard. Some will contradict each other. Here's how to sort them, so you don't try to fix everything at once.
+After you have feedback from three people, you'll have a list of things to fix. Some will be easy, some hard, and a few will contradict each other. Here's how to sort them, so you don't try to fix everything at once.
 
 Put each piece of feedback into one of three piles:
 
@@ -1855,20 +1855,20 @@ Thank them by name, soon after they help, and tell them what you did with their 
 
 That does two things. It shows them their time wasn't wasted, and it invites them to help again. Most people are happy to help a second time, if they know their first help mattered.
 
-If someone's feedback was hard to hear — if they found a big problem, or if they said the app was confusing — thank them especially. They did the brave thing. They told you the truth when it would have been easier to say "it's great." That's the person you want testing your next version, too.
+If someone's feedback was hard to hear — if they found a big problem, or if they said the app was confusing — thank them especially. They told you the truth when it would have been easier to say "it's great." That's the person you want testing your next version, too.
 
 And don't ask the same person to test every version, forever. Rotate your testers. A fresh pair of eyes sees things a familiar tester no longer notices, because the familiar tester has learned how your app works, even if it's confusing. A new tester hasn't learned it yet, and that's exactly what you need.
 
 ### When feedback hurts — and what to do about it
 
-It will hurt, at least once. Someone will say your app is confusing, or ugly, or not useful, and you'll feel it in your stomach. That's normal. It doesn't mean you should stop. It means you care.
+It will hurt, at least once. I said at the start of this chapter that you'd feel it, and you will, right in your stomach.
 
 Here's what I do when feedback hurts:
 
 1. **Write it down, word for word, and put the notebook down.** Don't reply immediately. Don't fix it immediately. Let it sit for an hour, or a day.
 2. **Come back, and read it as if someone else had received it.** Is it true? Is there a specific problem in there, underneath the hurt? Usually there is. "It's confusing" usually means "I couldn't find the Add button." That's fixable.
 3. **Fix the specific problem, not the feeling.** You can't fix "it's confusing" in general. You can fix "the Add button is hard to find." Fix that one thing, test it, and move on.
-4. **Thank the person.** Even if it hurt. Especially if it hurt. They told you something you needed to know.
+4. **Thank the person,** especially if it hurt. They told you something you needed to know.
 
 Don't throw the app away because one person didn't like it. Don't rebuild it from scratch because one tester got stuck. Fix the specific thing they got stuck on, test it with another person, and see if the next person gets stuck in the same place. If they don't, you fixed it. If they do, fix it again, differently.
 
@@ -1886,7 +1886,7 @@ Your app doesn't need to please everyone. It needs to do one job, for a real per
 - [ ] I thanked each tester by name, and told them what I did with their feedback.
 - [ ] I wrote down, in my notebook, who tested it, what they found, and what I fixed.
 
-If you can check off most of those, you have useful feedback, and you've used it well. That's more than most first apps ever get.
+If you can check off most of those, you have useful feedback, and you've used it well.
 
 ### Try this now
 
