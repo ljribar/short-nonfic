@@ -2068,11 +2068,9 @@ That one line is the start of your log. Keep it going, every time you change som
 
 ## What to Build Next — and When to Hire a Real Developer
 
-You've built an app. You've shared it safely. You've got feedback, fixed the problems, and learned how to come back to it after a break. Now comes the question every builder asks, sooner or later: what next?
+Say the gardener's client tracker has been running for a month. She opens it every morning, it saves, and Mrs. Patel is right where she should be. Now comes the question every builder asks, sooner or later: what next?
 
 There are three good answers, and one bad one. The bad one is: build a bigger, more complicated app, right away, because the first one worked. The good ones are: make the first app better, build a second small app, or hire a real developer for the job that's too big for vibe coding.
-
-This chapter will help you tell those apart, so you spend your time, and your money, on the right one.
 
 ### Option 1: Make the first app better
 
@@ -2101,7 +2099,7 @@ Better doesn't mean: a lending tracker, a wishlist, barcode scanning, and a publ
 **For the pottery studio's booking form:**
 Better might mean: showing bookings in date order, soonest first. Or a clear confirmation message, so customers know their booking worked. Or a way to mark a booking as confirmed with one tap.
 
-Better doesn't mean: taking payment online, automatic calendar syncing, and reminder texts, all at once. Those are real projects, with real complications — payments, calendars, and messages all need care, and they all need to be tested carefully. Pick one, if a real customer needs it, and build it as version two.
+Better doesn't mean: taking payment online, automatic calendar syncing, and reminder texts, all at once. Each of those is a project of its own, and payments, calendars and text messages all have to be tested carefully. Pick one, if a real customer needs it, and build it as version two.
 
 The rule is the same as in Chapter 6: **version one does one job. Version two can do more.** "Better" means doing the one job better, not doing five jobs at once.
 
@@ -2118,13 +2116,13 @@ Here's how to tell whether your second idea is a good second app, or a version t
 - If the second idea uses the same list, the same people, or the same information as the first app, it's probably version two of the first app, not a second app. Build it as an improvement to the first app, not as a new one.
 - If the second idea is a completely different list, for a different job, with different people using it, it's probably a second app. Build it the same way you built the first one: small, one job, test it, share it safely.
 
-For example: the gardener has a client tracker. She also wants a way to track her plants — what she planted where, when to water them, when to prune them. That's a second app. It's a different list, for a different job. She can build it the same way, in a weekend, using the same skills.
+For example: the gardener has a client tracker. She also wants a way to track her plants — what she planted where, when to water them, when to prune them. Different list, different job: that's a second app, and she can build it the same way, in a weekend, using the same skills.
 
 The book collector has a book collection app. She also wants a way to track the books she has lent to friends, and when they're due back. That's version two of the first app, not a second app, because it uses the same books, the same list, and the same information. She should add it to the first app, when she's ready, not build a whole new one.
 
-The pottery studio owner has a booking form. She also wants a simple way to track which glazes she has in stock, and when to order more. That's a second app. It's a different list, for a different job. She can build it the same way.
+The pottery studio owner has a booking form. She also wants a simple way to track which glazes she has in stock, and when to order more. That's a second app too.
 
-If you do build a second app, start from the beginning: Chapter 2, pick a project small enough to finish. Chapter 3, describe it well. Part 2, build it one step at a time. Part 3, share it safely. Don't skip the steps because you've done them once. The steps are what make the second app work, just as they made the first one work.
+If you do build a second app, start from the beginning: Chapter 2, pick a project small enough to finish. Chapter 3, describe it well. Part 2, build it one step at a time. Part 3, share it safely. Don't skip steps because you've done them once. They're what made the first app work.
 
 And keep the two apps separate in your notebook. Give each one its own project statement, its own log, and its own share checklist. Don't mix them up. That's how small apps stay small, and useful, instead of turning into one big, confusing app that does five jobs badly.
 
@@ -2134,17 +2132,17 @@ This is the option people are most nervous about, and the one they most often ge
 
 Here's the honest answer, after 45 years: **vibe coding is for small, simple apps. A real developer is for apps that are big, complicated, or risky.**
 
-Here's how to tell which one you have.
+How to tell which one you have:
 
 **Hire a real developer when:**
 
-- **Money is involved.** If your app takes payments, handles card details, or moves money in any way, hire a professional. Payments need to be secure, they need to be tested properly, and they need to comply with rules you don't want to learn by making a mistake. Don't vibe-code a payment system. That's not a weekend project. That's a professional job.
+- **Money is involved.** If your app takes payments, handles card details, or moves money in any way, hire a professional. Payments need to be secure, they need to be tested properly, and they need to comply with rules you don't want to learn by making a mistake. Don't vibe-code a payment system.
 
 - **Other people's private information is at risk, at scale.** If your app will hold information for hundreds of people, or if a mistake could expose that information to the wrong person, hire a professional. A client tracker for 40 people, used only by you, is a vibe coding project. A system for 400 clients, used by five staff, with logins and different levels of access, is a professional project.
 
-- **It has to work all the time, for strangers, without you there to fix it.** If your app is a business — if customers depend on it, if it has to work at 2 a.m., if a failure would cost you money or reputation — hire a professional. Vibe coding is for tools you use, and tools a few people you know use. It's not, yet, for systems that have to work perfectly, for strangers, all the time.
+- **It has to work all the time, for strangers, without you there to fix it.** If your app is a business — if customers depend on it, if it has to work at 2 a.m., if a failure would cost you money or reputation — hire a professional. Vibe coding is for tools you use, and tools a few people you know use. It isn't ready yet for systems strangers depend on around the clock.
 
-- **You've tried three times, and it still doesn't work.** If you've described it well, tried it with real examples, broken it into smaller pieces, started a fresh conversation, and it still doesn't work after three honest tries, that's a sign. That doesn't mean you're bad at this. It means the job is harder than it looks, and that a professional will do it faster, and more reliably, than you will by trying a fourth time.
+- **You've tried three times, and it still doesn't work.** If you've described it well, tried it with real examples, broken it into smaller pieces, started a fresh conversation, and it still doesn't work after three honest tries, that's a sign. That says nothing about you. The job is harder than it looks, and a professional will do it faster and more reliably than a fourth try will.
 
 - **You need something the AI can't do reliably.** Some things are hard for AI to build well: complex calculations, connections to other systems, apps that have to work offline, apps that have to be in an app store. If your idea needs one of those, ask a developer whether it's possible, and what it would cost, before you spend a month trying to vibe-code it.
 
@@ -2154,7 +2152,7 @@ Here's how to tell which one you have.
 
 - **You haven't tried it yourself yet.** If you have an idea, but you haven't built a first version, build the first version first, with AI, in a weekend. That first version will teach you what you actually need, what you don't need, and what to ask a developer for, if you do hire one. A developer will do a better job if you can show them a working first version, and say "I want this, but better, and with payments," than if you say "I have an idea for an app" and nothing else.
 
-- **You think a developer will make it "professional" by making it bigger.** Bigger isn't more professional. A small app that does one job well is more professional than a big app that does five jobs badly. If a developer suggests adding a dashboard, user accounts, and a mobile app, all at once, ask them why, and what problem each one solves for a real person. If they can't answer in plain words, they aren't the right developer for you.
+- **You think a developer will make it "professional" by making it bigger.** Bigger isn't more professional. A small app that does one job well is more professional than a big one that sprawls. If a developer suggests adding a dashboard, user accounts, and a mobile app, all at once, ask them why, and what problem each one solves for a real person. If they can't answer in plain words, they aren't the right developer for you.
 
 ### How to hire a developer, if you do
 
@@ -2164,7 +2162,7 @@ If you decide to hire someone, here's how to do it well, using everything you've
 Don't just describe your idea. Show them the working first version, even if it's simple. Show them your project statement, your description from Chapter 3, your log, your feedback notes, and your version-two list. That's the clearest brief a developer can get, and it will save you both time and money. A developer who can see what you've built, and what you want next, can give you a realistic price and a realistic time. A developer who only hears an idea can't.
 
 **2. Ask for one job, not five.**
-Say: "I have a client tracker that works. I want you to add one thing: taking payment online, safely. Nothing else. How much would that cost, and how long would it take?" That's a job a developer can price. "I want a complete business management platform" isn't a job. It's five jobs, and no developer can price it honestly without a long conversation first.
+Say: "I have a client tracker that works. I want you to add one thing: taking payment online, safely. Nothing else. How much would that cost, and how long would it take?" That's a job a developer can price. "I want a complete business management platform" is five jobs, and no developer can price it honestly without a long conversation first.
 
 **3. Ask them to explain it in plain words.**
 A good developer will explain what they're going to do, in words you understand, without jargon. If they can't, or if they make you feel stupid for asking, they aren't the right developer for you. You've spent a whole book learning to describe things clearly. Expect the same from them.
@@ -2173,7 +2171,7 @@ A good developer will explain what they're going to do, in words you understand,
 Use the same "what does done look like" from Chapter 3. "When a customer pays, I see the payment in the list, the customer sees a confirmation, and the money arrives in my account. I can test it with a real payment, and it works." Write that down, and agree on it before they start. That's your test, at the end, for whether the job is finished.
 
 **5. Ask who owns the code, and what happens if they disappear.**
-This is important, and people forget to ask it. If a developer builds something for you, who owns it? Can you take it to another developer if the first one stops replying? Will they write down how it works, so someone else can fix it? Get the answers in writing, before you pay. A good developer will be happy to answer. A developer who won't answer is telling you something.
+People forget to ask this one. If a developer builds something for you, who owns it? Can you take it to another developer if the first one stops replying? Will they write down how it works, so someone else can fix it? Get the answers in writing, before you pay. A good developer will be happy to answer. A developer who won't answer is telling you something.
 
 **6. Pay in stages, not all at once.**
 Agree to pay part at the start, part when you can test a working version, and part when it's finished and you've tested it with real examples. Don't pay everything upfront. Don't pay everything at the end, either, if the developer has done the work. Stages are fair to both sides.
@@ -2184,15 +2182,15 @@ You don't need to know how to code to hire a developer well. You need to know wh
 
 Here are the projects to avoid, at least for now, however tempting they sound.
 
-**Don't build a bigger version of your app just because the first one worked.** A client tracker for 40 clients is a good app. A "complete business management platform" isn't a better app. It's a different, much harder project, and it will take you months, not a weekend. If you need a bigger system, hire a developer, and show them your small working version as the brief.
+**Don't build a bigger version of your app just because the first one worked.** A client tracker for 40 clients is a good app. Growing it into a business management system is a different, much harder project, and it'll take you months, not a weekend. If you need a bigger system, hire a developer, and show them your small working version as the brief.
 
 **Don't build an app to sell, before you've built an app to use.** If your first app works for you, and three other people ask for a copy, that's a good sign. If you have an idea for an app you think other people will buy, but you haven't built one for yourself yet, build one for yourself first. You'll learn more from using your own app for a month than from thinking about selling an app for a year.
 
-**Don't build an app that needs to be perfect.** No app is perfect. Your app doesn't need to be perfect. It needs to do one job, reliably, for a real person. If it does that, it's good enough. Improve it, slowly, one fix at a time, based on real use — not based on a list of features you think it should have.
+**Don't build an app that needs to be perfect.** No app is perfect, and yours doesn't need to be. It needs to do one job reliably for a real person. If it does that, it's good enough. Improve it, slowly, one fix at a time, based on real use — not based on a list of features you think it should have.
 
-**Don't build five apps at once.** Pick one. Finish it. Use it. Then pick the next one. Five half-finished apps are worth less than one finished app you use every day.
+**Don't build five apps at once.** Pick one, finish it and use it before you pick the next one. Five half-finished apps are worth less than one finished app you use every day.
 
-### Checklist: What is next for me?
+### Checklist: What's next for me?
 
 - [ ] I can use my first app every day, for its one job, without working around it.
 - [ ] I have a version-two list, with the most useful improvement at the top.
@@ -2221,7 +2219,7 @@ Write down, in your notebook, your answer to this question:
 
 Now write down the first small step you'll take, on that date. Not the whole project. The first step. "Open my notebook, and read my version-two list." "Send the link to one tester." "Ask a developer for a price for adding payments."
 
-That first step is how a next project starts. Not with a big plan, and not with a big promise. With one small step, on a real date, in your notebook.
+That's how the next project starts: one small step, on a real date, written in your notebook.
 
 ---
 
