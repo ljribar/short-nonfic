@@ -16,7 +16,7 @@ Your app is small. That's your advantage. You can answer these questions in an a
 
 Keep your notebook close by for this part. You'll need it more here than anywhere else in the book.
 
-— L. J. Ribar
+— L J Ribar
 
 ---
 

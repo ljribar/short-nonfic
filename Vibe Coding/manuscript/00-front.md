@@ -2,7 +2,7 @@
 
 ## Build Your First Real App in a Weekend — No CS Degree Required
 
-**By L. J. Ribar**
+**By L J Ribar**
 
 ## A note before you start
 
@@ -16,7 +16,7 @@ This book won't teach you to be a programmer. It will teach you to be a builder:
 
 No jargon without an explanation. No step you're expected to already know. If something breaks, and it will, we'll fix it together.
 
-— L. J. Ribar
+— L J Ribar
 
 ---
 

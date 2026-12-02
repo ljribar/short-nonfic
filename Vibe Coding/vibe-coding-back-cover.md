@@ -1,7 +1,7 @@
 # Vibe Coding — Paperback Back Cover
 
 **Book:** Vibe Coding for Beginners — Build Your First Real App in a Weekend — No CS Degree Required
-**Author:** L. J. Ribar
+**Author:** L J Ribar
 **Trim:** 6 x 9 in, paperback
 **Front cover:** Option B, teal-and-yellow building blocks — final choice, confirmed 1 Dec 2026
 **Back cover art:** `media-generation-vibe-coding-back-cover-0-d86b3d25-3748-455a-a5d5-e9470e822e45.webp` in `covers/` — same teal/yellow split and puzzle-block motif as the front, with empty space at the top for the copy below, and a white barcode box at bottom right.
@@ -29,10 +29,10 @@ By Sunday night, you'll have a working, shareable app — not a list of prompts,
 - Test it, share it safely, and keep it working a week later
 
 ### Author bio (back cover, short version)
-L. J. Ribar has worked as a developer for 45 years. He founded Picasso Software Group, where he built systems handling more than 70,000 orders a day. His recent work is in C#, from 2014 to 2025, with Python and .NET. He writes for people who want to build real software without first becoming professional programmers.
+L J Ribar has worked as a developer for 45 years. He founded Picasso Software Group, where he built systems handling more than 70,000 orders a day. His recent work is in C#, from 2014 to 2025, with Python and .NET. He writes for people who want to build real software without first becoming professional programmers.
 
 ## Spine text
-VIBE CODING — L. J. Ribar
+VIBE CODING — L J Ribar
 Use on the spine only if the final page count is 79 pages or more. The manuscript is about 180–200 pages, so spine text is expected.
 
 ## Paperback specs — check against the final interior before uploading

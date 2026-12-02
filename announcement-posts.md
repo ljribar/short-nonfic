@@ -1,6 +1,6 @@
 # Announcement Posts — Two New Books
 
-**Author:** L. J. Ribar
+**Author:** L J Ribar
 **Prepared:** 1 December 2026
 **Status:** Draft for review. Do not post until L. has checked the wording.
 
@@ -11,7 +11,7 @@
 - `[ljribar.com/books link]` — https://ljribar.com/books, once that page is live
 - Cover images: `covers/vibe-coding-option-b-building-blocks.webp` and `covers/starting-over-50-option-a-sunrise-path.webp`
 
-**Publisher:** Wine Glass Press (L. J. Ribar, Founder & Publisher, 2019–present, per his CV)
+**Publisher:** Wine Glass Press (L J Ribar, Founder & Publisher, 2019–present, per his CV)
 
 ---
 
@@ -91,7 +91,7 @@ If you want to hear when they're out, subscribe to this Substack — that's the 
 
 Thank you for reading. I'll be back with the launch dates.
 
-— L. J. Ribar
+— L J Ribar
 
 *P.S. Both books will also be listed at ljribar.com/books once that page is live.*
 

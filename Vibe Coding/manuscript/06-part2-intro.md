@@ -4,25 +4,25 @@
 
 Part 1 was thinking. Part 2 is building.
 
-You have a project small enough to finish, and a description the AI can actually build from. Now we take that description, give it to an AI tool, and build your app, one step at a time, testing as we go.
+You have a project small enough to finish, and a description the AI can actually build from. Now you hand it to the AI and start building.
 
 You won't write a line of code. You'll describe, try, fix, and try again.
 
-Expect the first version to be roughly right and partly wrong. Expect to get stuck at least once. Expect the second hour to be easier than the first. None of that means you're doing it wrong. That's what building software feels like.
+Expect the first version to be roughly right and partly wrong. Expect to get stuck at least once, and expect the second hour to go easier than the first. That's what building software feels like.
 
 The tools have changed completely since I started. The way you build something good hasn't: start small, try it with real examples, fix what's wrong, and don't add more until the first version works.
 
 Keep your project statement from Chapter 2 and your description from Chapter 3 close by. You'll use them all weekend.
 
-— L. J. Ribar
+— L J Ribar
 
 ---
 
 This is the part where your app stops being an idea on paper and starts being something you can open, click, and show someone.
 
-We'll go slowly, on purpose. The weekend isn't a race. It's a shape: a few focused hours, with breaks, where you build one small thing and finish it.
+We'll go slowly, on purpose. Plan on a few focused hours, with breaks, where you build one small thing and finish it.
 
-Here's the shape of the weekend, so you know where you are at any point:
+This is how the weekend usually goes, so you know where you are at any point:
 
 - **Friday evening, or Saturday morning — Chapter 4:** Pick one tool, set up your project in one place, and stop shopping for tools.
 - **Saturday, first two hours — Chapter 5:** Paste in your description, get a first working version, and test whether it saves.

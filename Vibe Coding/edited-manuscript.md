@@ -2,7 +2,7 @@
 
 ## Build Your First Real App in a Weekend — No CS Degree Required
 
-**By L. J. Ribar**
+**By L J Ribar**
 
 ## A note before you start
 
@@ -16,7 +16,7 @@ This book won't teach you to be a programmer. It will teach you to be a builder:
 
 No jargon without an explanation. No step you're expected to already know. If something breaks, and it will, we'll fix it together.
 
-— L. J. Ribar
+— L J Ribar
 
 ---
 
@@ -559,8 +559,6 @@ If the answer is no, go back to the part that felt unclear, add an example, and 
 
 You now know what vibe coding is, you've picked a project small enough to finish, and you know how to describe it so the AI can build it.
 
-That's more than most people ever learn. The rest is practice, and that starts in Part 2.
-
 ---
 
 # Part 2 — The Build Weekend
@@ -569,25 +567,25 @@ That's more than most people ever learn. The rest is practice, and that starts i
 
 Part 1 was thinking. Part 2 is building.
 
-You have a project small enough to finish, and a description the AI can actually build from. Now we take that description, give it to an AI tool, and build your app, one step at a time, testing as we go.
+You have a project small enough to finish, and a description the AI can actually build from. Now you hand it to the AI and start building.
 
 You won't write a line of code. You'll describe, try, fix, and try again.
 
-Expect the first version to be roughly right and partly wrong. Expect to get stuck at least once. Expect the second hour to be easier than the first. None of that means you're doing it wrong. That's what building software feels like.
+Expect the first version to be roughly right and partly wrong. Expect to get stuck at least once, and expect the second hour to go easier than the first. That's what building software feels like.
 
 The tools have changed completely since I started. The way you build something good hasn't: start small, try it with real examples, fix what's wrong, and don't add more until the first version works.
 
 Keep your project statement from Chapter 2 and your description from Chapter 3 close by. You'll use them all weekend.
 
-— L. J. Ribar
+— L J Ribar
 
 ---
 
 This is the part where your app stops being an idea on paper and starts being something you can open, click, and show someone.
 
-We'll go slowly, on purpose. The weekend isn't a race. It's a shape: a few focused hours, with breaks, where you build one small thing and finish it.
+We'll go slowly, on purpose. Plan on a few focused hours, with breaks, where you build one small thing and finish it.
 
-Here's the shape of the weekend, so you know where you are at any point:
+This is how the weekend usually goes, so you know where you are at any point:
 
 - **Friday evening, or Saturday morning — Chapter 4:** Pick one tool, set up your project in one place, and stop shopping for tools.
 - **Saturday, first two hours — Chapter 5:** Paste in your description, get a first working version, and test whether it saves.
@@ -1564,7 +1562,7 @@ Your app is small. That's your advantage. You can answer these questions in an a
 
 Keep your notebook close by for this part. You'll need it more here than anywhere else in the book.
 
-— L. J. Ribar
+— L J Ribar
 
 ---
 
@@ -2261,7 +2259,7 @@ So go use your app. Show it to someone. Tell them, in one sentence, what it does
 
 Thank you for building with me.
 
-— L. J. Ribar
+— L J Ribar
 
 ---
 

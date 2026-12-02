@@ -1,6 +1,6 @@
 # Website Descriptions — ljribar.com (and later, publishing site)
 
-**Author:** L. J. Ribar
+**Author:** L J Ribar
 **Prepared:** 1 December 2026
 **Use:** Paste onto ljribar.com now. The same copy can be reused on the publishing site later — the combined page below is written so it works on either site, with only the buy links to change.
 **Status:** Draft for review. Buy links are placeholders — replace `[Amazon link]` with the live Amazon URL once each book is published. Do not add review quotes, credentials, or claims that are not in this file.
@@ -12,9 +12,9 @@ All facts use only verified facts from the manuscripts and the KDP listing pack.
 # Option 1 — One combined page (recommended for ljribar.com)
 
 **Page slug:** `ljribar.com/books`
-**Page title (H1):** Books by L. J. Ribar
-**SEO title:** Books by L. J. Ribar — Vibe Coding & Starting Over at 50+
-**SEO meta description (155 characters):** Two practical nonfiction books by L. J. Ribar: build your first real app in a weekend, and find part-time, remote work after 50.
+**Page title (H1):** Books by L J Ribar
+**SEO title:** Books by L J Ribar — Vibe Coding & Starting Over at 50+
+**SEO meta description (155 characters):** Two practical nonfiction books by L J Ribar: build your first real app in a weekend, and find part-time, remote work after 50.
 
 ## Page intro — paste at the top
 
@@ -86,7 +86,7 @@ Three practical project tracks run through the book: a client tracker, a book co
 
 ## About the author — short version for this book
 
-L. J. Ribar has worked as a developer for 45 years. He founded Picasso Software Group, where he built systems handling more than 70,000 orders a day. His recent work is in C#, from 2014 to 2025, with Python and .NET. He writes for people who want to build real software without first becoming professional programmers.
+L J Ribar has worked as a developer for 45 years. He founded Picasso Software Group, where he built systems handling more than 70,000 orders a day. His recent work is in C#, from 2014 to 2025, with Python and .NET. He writes for people who want to build real software without first becoming professional programmers.
 
 ## FAQ — Vibe Coding
 
@@ -103,7 +103,7 @@ If you pick a project small enough to finish — the book shows you how in Chapt
 The book does not recommend one tool as the default. It teaches the process — describing, testing, debugging, and publishing — so it still works when tools change.
 
 **Is this book AI-generated?**
-No. It was drafted with the assistance of AI tools, and reviewed, edited, and approved by the human author, L. J. Ribar.
+No. It was drafted with the assistance of AI tools, and reviewed, edited, and approved by the human author, L J Ribar.
 
 ---
 
@@ -159,7 +159,7 @@ Plus a closing chapter, a full-book 90-day checklist, and a new chapter:
 How to use AI to draft, organise, and check a job search — and how to check every claim it makes, so it never invents work, employers, or titles for you.
 
 **Appendix A — A Full Sample CV**
-L. J. Ribar's revised CV, reproduced in full as a worked example.
+L J Ribar's revised CV, reproduced in full as a worked example.
 
 **Appendix B — A Full Sample Cover Letter**
 A full sample cover letter for a part-time remote Senior .NET / C# role, with notes on each paragraph.
@@ -174,7 +174,7 @@ Templates included: a skills inventory, a translation table for old titles into 
 
 ## About the author — short version for this book
 
-L. J. Ribar has worked as a developer for 45 years. He founded Picasso Software Group, where he built systems handling more than 70,000 orders a day. His recent work is in C#, from 2014 to 2025, with Python and .NET. He is now making a career change himself, looking for 20–24 hours a week of remote work after knee surgery, and this book is the playbook he is using.
+L J Ribar has worked as a developer for 45 years. He founded Picasso Software Group, where he built systems handling more than 70,000 orders a day. His recent work is in C#, from 2014 to 2025, with Python and .NET. He is now making a career change himself, looking for 20–24 hours a week of remote work after knee surgery, and this book is the playbook he is using.
 
 ## FAQ — Starting Over at 50+
 
@@ -191,7 +191,7 @@ Yes. Chapter 10 covers handling age, salary, gaps, and health questions straight
 Yes — Chapter 13 shows how, with one rule throughout the book: check every claim AI makes, and never let it invent your history. The book includes a full sample CV and a full sample cover letter that use only verified history.
 
 **Is this book AI-generated?**
-No. It was drafted with the assistance of AI tools, and reviewed, edited, and approved by the human author, L. J. Ribar.
+No. It was drafted with the assistance of AI tools, and reviewed, edited, and approved by the human author, L J Ribar.
 
 ---
 
@@ -209,7 +209,7 @@ The SEO titles and meta descriptions for each book are listed at the top of each
 
 # Shared "About the author" — for the bottom of the Books page
 
-L. J. Ribar has worked as a developer for 45 years, writing software since 1983. He founded Picasso Software Group, acquired by Fortna in 2003, where he built systems handling more than 70,000 orders a day. His recent work is in C#, from 2014 to 2025, with Python and .NET. He is the author of nine computer science books, including *TopSpeed C Made Easy* (1990) and *The C DiskTutor* (1991).
+L J Ribar has worked as a developer for 45 years, writing software since 1983. He founded Picasso Software Group, acquired by Fortna in 2003, where he built systems handling more than 70,000 orders a day. His recent work is in C#, from 2014 to 2025, with Python and .NET. He is the author of nine computer science books, including *TopSpeed C Made Easy* (1990) and *The C DiskTutor* (1991).
 
 He lives in Poynette, Wisconsin.
 
@@ -220,7 +220,7 @@ He lives in Poynette, Wisconsin.
 - Replace every `[Buy on Amazon]` placeholder with the live Amazon link once each edition is published. Do not link to Amazon until the listing is live, or visitors will land on a missing page.
 - Use the cover image files named above. Do not use a cover with a price, a review quote, or a credential on it — none are verified.
 - If you publish in 2027, the copyright year in the books is 2026 — update it in the manuscripts before upload, and do not change the year in this file unless you also change it there.
-- The AI note in each FAQ matches the copyright-page wording in both full manuscripts: "This book was drafted with the assistance of AI tools. The text was reviewed, edited, and approved by the human author, L. J. Ribar."
+- The AI note in each FAQ matches the copyright-page wording in both full manuscripts: "This book was drafted with the assistance of AI tools. The text was reviewed, edited, and approved by the human author, L J Ribar."
 
 ---
 

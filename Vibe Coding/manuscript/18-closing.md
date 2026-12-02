@@ -20,4 +20,4 @@ So go use your app. Show it to someone. Tell them, in one sentence, what it does
 
 Thank you for building with me.
 
-— L. J. Ribar
+— L J Ribar
