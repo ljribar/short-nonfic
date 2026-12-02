@@ -1904,13 +1904,13 @@ When they reply, write down what they said, word for word, in your notebook. Put
 
 ## Fixing It a Week Later — How to Come Back to AI Code You Didn't Write
 
-You built your app on a weekend. It worked, you shared it, and you got feedback. You fixed a few things. Then life happened, and you didn't open it for a week. Or a month.
+You built your app on a weekend. It worked, you shared it, and you got feedback. You fixed a few things. Then other things got in the way, and you didn't open it for a week. Or a month.
 
 Now you open it again, and something is wrong. Or you want to add a small feature. Or a customer tells you the booking form isn't working. And you stare at the screen and think: "I built this, but I don't remember how. I didn't write this code. How am I supposed to fix it?"
 
-That feeling is normal. It's also fixable. This chapter is about how to come back to an app you built with AI, understand it again quickly, and fix it, without having to learn to code, and without having to rebuild it from scratch.
+That feeling is normal. It's also fixable. You can come back to an app you built with AI, get your bearings quickly, and fix it, without learning to code or rebuilding it from scratch.
 
-The secret isn't memory. It's notes. If you kept the notebook I've been asking you to keep all through this book, coming back is ten times easier. If you didn't keep it, start now, and this chapter will still work — it will just take a little longer the first time.
+What gets you back in is your notes, not your memory. If you kept the notebook I've been asking you to keep all through this book, coming back is a lot easier. If you didn't keep it, start now, and this chapter will still work. It'll just take a little longer the first time.
 
 ### First, find your notes — or make them now
 
@@ -1928,15 +1928,15 @@ Your list of fixes, in order. Your version-two list. Your share checklist from C
 **4. Your account details.**
 Which tool did you use? Which email did you sign in with? What's the project called in the tool? Write those three things on the first page of your notebook, in big letters, if they aren't there already. I know that sounds obvious. It's the thing people forget most often, usually when they need it most.
 
-If you can't find your project in the tool at all — if you open it and you can't see it — don't panic. Check whether you signed in with a different email, or with Google instead of a password, or on a different device. Check your email for a welcome message from the tool, which will tell you which address you used. Ask the tool's help pages, in plain language: "I built a project called Gardening Clients and I can't find it. How do I find it?" Most of the time, the project is there. You're just signed in the wrong way, or looking in the wrong place.
+If you open the tool and can't find your project at all, don't panic. Check whether you signed in with a different email, or with Google instead of a password, or on a different device. Check your email for a welcome message from the tool, which will tell you which address you used. Ask the tool's help pages, in plain language: "I built a project called Gardening Clients and I can't find it. How do I find it?" Most of the time, the project is there. You're just signed in the wrong way, or looking in the wrong place.
 
 ### Open the app and try it before you change anything
 
-Before you fix anything, or add anything, do the ten-minute test from Chapter 7, again, with real examples. Add something, find it again, change it, do the save test, try it on your phone.
+Before you fix or add anything, run the ten-minute test from Chapter 7 again, with real examples. Add something, find it again, change it, do the save test, try it on your phone.
 
 Write down what works and what doesn't, in your notebook, with today's date. That list is your starting point. It tells you what has broken since last time, what still works, and what you actually need to fix — instead of what you *think* you need to fix, from memory.
 
-Don't skip this step because you're in a hurry. It takes ten minutes, and it stops you from fixing the wrong thing. I've watched professionals spend an hour fixing a problem that didn't exist, because they didn't try the app first. Try it first. Always.
+Don't skip this step because you're in a hurry. It takes ten minutes, and it stops you from fixing the wrong thing. I've watched professionals spend an hour fixing a problem that didn't exist, because they didn't try the app first. Try it first.
 
 **For each track — a quick return test:**
 
@@ -1950,7 +1950,7 @@ If any of those fail, that failure is your first fix. Write it down, in the bug 
 
 ### How to ask the AI to explain your own app to you
 
-You didn't write the code. That means you can't read the code to understand it. But you can ask the AI to explain it to you, in plain words. That's a perfectly good thing to do, and professionals do it all the time.
+You didn't write the code. That means you can't read the code to understand it. But you can ask the AI to explain it to you, in plain words. Professionals do it all the time.
 
 Open the conversation where you built the app, and ask the AI one of these questions, word for word if you like:
 
@@ -1988,7 +1988,7 @@ Don't try to do all five in one sitting. Do the first two, and if they work, you
 
 ### When the AI has forgotten — starting a fresh conversation
 
-Sometimes, when you come back after a few weeks, the AI will seem to have forgotten your app. It will suggest a feature you already have. It will try to fix a problem you already fixed. It will build a new version that doesn't match the old one.
+Sometimes, when you come back after a few weeks, the AI will seem to have forgotten your app. It'll suggest a feature you already have, try to fix a problem you already fixed, or build a new version that doesn't match the old one.
 
 That happens because the conversation is long, and the AI is trying to remember too much at once. The fix is the one from Chapter 7: **start a fresh conversation, with a clean description.** Follow the steps there, with three additions for coming back after a while:
 
@@ -2000,7 +2000,7 @@ That happens because the conversation is long, and the AI is trying to remember 
 
 If you take one habit from this chapter, take this one: **keep a log.**
 
-A log is just a short list, with dates, of what you did to your app, and what happened. One line per change. That's all.
+A log is just a short list, with dates, of what you did to your app, and what happened. One line per change.
 
 Here's what a log looks like, for the gardener:
 
@@ -2014,9 +2014,9 @@ Here's what a log looks like, for the gardener:
 
 That's four lines, over five weeks. It tells you, in a glance, what the app does now, what has been fixed, and what to check next time. It tells a friend, or a developer you hire later, what has happened to the app, without you having to remember it all.
 
-Keep the log in your notebook, or in a simple document on your computer, or in a note on your phone. Pick one place, and use it every time you change something. Write the date, what you changed, and whether the save test passed. That's enough.
+Keep the log in your notebook, or in a simple document on your computer, or in a note on your phone. Pick one place, and use it every time you change something. Write the date, what you changed, and whether the save test passed.
 
-If you hire a real developer later, and we'll talk about that in Chapter 12, show them the log. It will save them an hour of guessing, and it will save you money, because they won't have to reverse-engineer your app from scratch. A log is the cheapest insurance you can buy for a small app.
+If you hire a developer later (that's Chapter 12), show them the log. It will save them an hour of guessing, and it will save you money, because they won't have to reverse-engineer your app from scratch.
 
 ### What breaks most often after a break — and what to check first
 
@@ -2032,9 +2032,9 @@ You fixed the list order, and in doing so, you broke the Save button. Or you add
 Sometimes a tool updates, and an old app stops working properly in the new version. The symptom is usually an error message, or a feature that suddenly does nothing. Ask the AI, plainly: "This worked last month and doesn't work now. Has something changed in the tool? Can you fix it so it works again, in the simplest way?" Most of the time, it can.
 
 **4. You've forgotten how it works, not that it's broken.**
-This is the most common one, and the kindest one. The app works fine. You've just forgotten which button does what, or where the list is, or how to add a visit. That's not a bug. That's a sign that you need better notes, or a clearer screen, or both. Read your log, read your project statement, and try the app again, slowly, with a real example. If you still can't remember, ask the AI to explain it to you, as above, and write down the explanation in your notebook.
+This is the most common one, and the kindest one. The app works fine. You've just forgotten which button does what, or where the list is, or how to add a visit. It means you need better notes, or a clearer screen, or both. Read your log, read your project statement, and try the app again, slowly, with a real example. If you still can't remember, ask the AI to explain it to you, as above, and write down the explanation in your notebook.
 
-Don't rebuild the app because you've forgotten how it works. Re-read your notes, try it again, and ask for an explanation. Rebuilding is the last resort, not the first.
+Forgetting how it works is no reason to rebuild. Rebuilding is the last resort, not the first.
 
 ### Checklist: Can I come back to this app in a month?
 
@@ -2048,7 +2048,7 @@ Don't rebuild the app because you've forgotten how it works. Re-read your notes,
 - [ ] I did the share checklist from Chapter 9 again, if I changed anything about who can see the app.
 - [ ] I haven't deleted the old conversation or the old version, until the new version works and I've tested it.
 
-If you can check off most of those, you can come back to your app in a month and fix it. That's a real skill, and it's one most people never learn, because they never write anything down.
+If you can check off most of those, you can come back to your app in a month and fix it. Most people can't, because they never wrote anything down.
 
 ### Try this now
 
@@ -2060,7 +2060,7 @@ Then write one line in your log:
 
 > **Today's date:** Came back after [a week / a month]. Save test: [passed / failed]. Main job: [works / doesn't work]. Next fix: ______.
 
-That one line is the start of your log. Keep it going, every time you change something. Your future self — the one who comes back in a month, and is glad they did — will thank you.
+That one line is the start of your log. Keep it going, every time you change something. A month from now, when you open the app and can't remember a thing, that line is where you'll start.
 
 ---
 
