@@ -59,17 +59,15 @@ Appendix: The Full-Book Checklist
 
 You've probably already tried this. You opened an AI tool, typed something like "build me an app to track my customers," and watched it produce a page full of code. For a minute, it felt like magic. Then you tried to use it, and something didn't work. A button did nothing. A list wouldn't save. The page looked fine and behaved badly.
 
-That's not your fault. And it doesn't mean vibe coding doesn't work. It means nobody told you what you were actually doing.
+That's not your fault, and vibe coding still works. Nobody told you what you were actually doing.
 
-So let's start there, plainly.
+So let's start there.
 
 ### What it is
 
 Vibe coding is building software by describing what you want in ordinary language, and letting an AI write the code.
 
-You say what the app should do. The AI writes it. You try it. You tell the AI what's wrong, in ordinary language. It fixes it. You try it again.
-
-That's the whole loop:
+The whole thing is a loop:
 
 1. Describe it.
 2. Try it.
@@ -80,9 +78,7 @@ You don't write code. You don't need to know what a variable is, or what a datab
 
 Here's an example, made up but typical, that we'll follow through the book: a gardener who runs a small business on her own. She wanted a way to keep track of her clients: their names, their addresses, what work she did last time, and when she should go back. She didn't want a spreadsheet. She wanted something she could open on her phone, tap a name, and see the story of that client.
 
-That's a vibe coding project. It's small. It's specific. It has a real person using it for a real reason. She described it, the AI built a first version, she tried it, she said "the phone number field is too small and I need a place for notes about the dog," and the AI fixed it.
-
-That's vibe coding working as it should.
+That's a vibe coding project. It's small and specific, and a real person will use it for a real reason. She described it, the AI built a first version, she tried it, she said "the phone number field is too small and I need a place for notes about the dog," and the AI fixed it.
 
 Notice what she didn't need to do: she didn't learn a programming language, she didn't hire anyone, and she didn't wait six months for a developer to become available. She described a real problem, in her own words, and she kept describing it until the tool matched the way she actually works. That back-and-forth, not the first clever prompt, is where the app came from.
 
@@ -90,15 +86,13 @@ Notice what she didn't need to do: she didn't learn a programming language, she 
 
 It's not magic. It's not "type one sentence and get a finished business." And it's not a way to avoid thinking.
 
-Here are the things vibe coding is *not*:
-
 **It's not a replacement for knowing what you want.** If you tell the AI "build me something useful," it will build you something generic. It has to guess, and its guesses will be wrong. The clearer you are, the better it is. Chapter 3 is entirely about this, because it's the skill that matters most.
 
 **It's not a finished product on the first try.** The first version the AI gives you is a draft. Expect it to be roughly right and partly wrong. Professional developers work the same way — we build a rough version, try it, and fix it. The difference is that you'll be doing the trying and describing, and the AI will be doing the typing.
 
 **It's not free of mistakes.** AI code can look perfect and be wrong underneath. It can invent a library that doesn't exist. It can write logic that works for the first three entries and breaks on the fourth. It can leave a door open that should be locked, for example, letting anyone on the internet see your client list. I've spent my career finding exactly these kinds of problems in real systems. I'll show you the simple checks that catch most of them, in plain language, without turning you into a security expert.
 
-**It's not a career in a weekend.** This book won't make you a software engineer. It will make you someone who can build small, useful tools for yourself and your business. That's a different — and, for most people, more useful — thing.
+**It's not a career in a weekend.** This book won't make you a software engineer. It'll make you someone who can build small, useful tools for yourself and your business. For most people, that's the more useful thing to be.
 
 **It's not just prompts.** You'll see a lot of lists online with titles like "100 ChatGPT prompts for apps." A prompt is a sentence. Vibe coding is a conversation. The first sentence gets you started. The next ten sentences — "that button should save, not just look like it saves," "show the newest clients first," "make the text bigger on a phone" — are where the app actually gets built.
 
@@ -120,40 +114,40 @@ You don't need to fit one of these exactly, but see if you recognize yourself:
 
 **The organizer.** You run a club, a church group, a class, a family reunion, a volunteer schedule. You're the person everyone asks, "Who's coming on Saturday, and who has paid?" You want a simple page that answers that question without you having to answer it twenty times.
 
-**The curious maker.** You have an idea you've been carrying around for months. A collection you want to catalog. A little game for your grandchildren. A tool that would make your hobby easier. You want to try building it, and you want to finish it, not just start it.
+**The curious maker.** You have an idea you've been carrying around for months. Maybe it's a collection you want to catalog, a little game for your grandchildren, or a tool that would make your hobby easier. You want to try building it, and you want to finish it, not just start it.
 
-If you're any of those people, you're in the right place.
+If you saw yourself in one of those, Chapter 2 has a starter project built for you.
 
 ### What you will need
 
-Not much. Honestly, not much.
+Not much.
 
 - **A computer or a tablet.** A phone will work for trying things, but building is much easier with a keyboard and a bigger screen.
 - **An internet connection.** The AI tools run online.
 - **An AI tool.** The names you'll hear most are Claude, ChatGPT, Cursor, and Replit. Chapter 4 shows you how to pick one in twenty minutes. If you already have one you like, use it.
-- **An hour or two, spread out.** You don't need a whole free weekend to start. You need a focused hour to pick a project and describe it, and then a few more hours to build it. The weekend in the title is a promise that this is finishable, not that you must clear your calendar.
+- **An hour or two, spread out.** You don't need a whole free weekend to start. You need a focused hour to pick a project and describe it, and then a few more hours to build it. The weekend in the title means you can finish this, not that you have to clear your calendar.
 - **A willingness to be wrong in public — to the AI, at least.** You'll describe something, and the AI will misunderstand you. That's normal. You'll say it again, differently. It's not a sign that you're bad at this.
 
 You don't need to buy anything else before you start. Don't buy a course, a template pack, or a "pro" subscription because a video told you to. Start with the free or basic version of one tool, build one small thing, and then decide what you need.
 
 ### What "a real app" means in this book
 
-When I say "a real app," I mean something specific. It must do all four of these things:
+When I say "a real app," I mean something specific. It has to do all four of these things:
 
 1. **Someone else can open it.** Not just you, on your computer. A link you can send.
 2. **It remembers things.** If you add a client on Tuesday, that client is still there on Thursday.
 3. **It does the job you built it for.** Not a demo, not a picture of an app — the actual job.
 4. **You can explain it in one sentence.** "It tracks my gardening clients and tells me when to go back." If you can't say that, it's not finished yet.
 
-That's a high bar, and it's deliberately high. A lot of vibe coding tutorials stop at step one: a pretty page that does nothing. We aren't stopping there.
+That's a high bar, and it's deliberately high. A lot of vibe coding tutorials stop at a pretty page that does nothing. This book goes all four steps.
 
 ### A quick warning about AI mistakes
 
-I promised you a warning, so here it is, early, because it will save you frustration later.
+A warning, early, because it'll save you frustration later.
 
 AI is very good at producing code that *looks* right. It's less good at producing code that *is* right in every case. The three mistakes you'll meet most often are:
 
-**1. The invented thing.** The AI will sometimes use a library, a feature, or a function that sounds real but doesn't exist. It's not lying to you on purpose — it's guessing, confidently. The symptom is usually an error message, or a feature that simply does nothing. The fix is usually to tell the AI, "That doesn't work — please use a simpler, standard way to do this," and let it try again.
+**1. The invented thing.** The AI will sometimes use a library, a feature, or a function that sounds real but doesn't exist. It doesn't mean to mislead you. It guesses, and it sounds just as sure when it's wrong. The symptom is usually an error message, or a feature that simply does nothing. The fix is usually to tell the AI, "That doesn't work — please use a simpler, standard way to do this," and let it try again.
 
 **2. The half-finished job.** The AI will build the part you can see — the form, the buttons, the list — and quietly skip the part you can't see, like actually saving the information. The symptom is: it works until you refresh the page, and then everything disappears. The fix is to test for saving, every time, from the very first version. We'll make that a habit in Part 2.
 
@@ -161,19 +155,19 @@ AI is very good at producing code that *looks* right. It's less good at producin
 
 You don't need to memorize these now. You need to know they exist, so that when they happen you think "ah, this is one of those," instead of "I must be doing this wrong."
 
-You aren't doing it wrong. This is what building software feels like, even for professionals. The difference is that professionals have learned to expect it.
+Professionals hit these too, every week. They've just learned to expect them.
 
 ### What a typical first hour looks like
 
-If you're wondering what you'll actually *do* in your first hour, here it is — no mystery.
+This is what your first hour actually looks like.
 
-First, you'll spend about fifteen minutes describing your project, using the structure from Chapter 3. You'll type it into the AI tool, and it will reply with a first version. That version will probably take a minute or two to appear. It will look impressive, and it will have at least one thing wrong with it.
+First, you'll spend about fifteen minutes describing your project, using the structure from Chapter 3. You'll type it into the AI tool, and in a minute or two it'll reply with a first version. It'll look impressive, and it'll have at least one thing wrong with it.
 
 Next, you'll spend about twenty minutes trying it. Click the buttons. Add a made-up client, or a real one. Search for something. Refresh the page and see if your test entry is still there. Write down what works and what doesn't, in plain words: "The Save button does nothing." "The list is in the wrong order."
 
 Then you'll spend about twenty minutes asking for fixes, one at a time. "When I click Save, nothing happens. Please make Save close the form and add the client to the top of the list." You'll try it again. Some things will be fixed. One thing will probably break in a new way. That's normal.
 
-That's the hour. Describe, try, fix, try again. You won't have written a line of code, and you'll have learned more about your app in that hour than in a week of thinking about it.
+ You won't have written a line of code, and you'll have learned more about your app in that hour than in a week of thinking about it.
 
 Don't expect the first hour to feel smooth. Expect it to feel like learning a new tool, because it is. The second hour is always easier than the first, because you already know what your app looks like, and you already know how to talk to the AI about it.
 
