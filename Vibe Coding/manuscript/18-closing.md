@@ -1,6 +1,6 @@
 ## Closing: What You Built, and What Comes Next
 
-You started this book without knowing how to code. You finish it with a real app — one that someone else can open, that remembers things, that does the job you built it for, and that you can explain in one sentence.
+You started this book without knowing how to code. You finish it with a real app, one that someone else can open, that remembers things, that does the job you built it for, and that you can explain in one sentence.
 
 That's not a small thing. Most people who have an idea for an app never build it. They think about it. They talk about it. They wait for the right time, or the right person, or the right course. You built it. In a weekend. Without writing a line of code.
 

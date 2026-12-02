@@ -14,7 +14,7 @@ Vibe coding changes that, if you use it right. It won't do your thinking for you
 
 This book won't teach you to be a programmer. It will teach you to be a builder: someone who can take a small, real problem, describe it clearly, and end the weekend with a working app you can actually show someone.
 
-No jargon without an explanation. No step you're expected to already know. If something breaks — and it will — we'll fix it together.
+No jargon without an explanation. No step you're expected to already know. If something breaks, and it will, we'll fix it together.
 
 — L. J. Ribar
 
@@ -84,7 +84,7 @@ That's a vibe coding project. It's small. It's specific. It has a real person us
 
 That's vibe coding working as it should.
 
-Notice what she didn't need to do: she didn't learn a programming language, she didn't hire anyone, and she didn't wait six months for a developer to become available. She described a real problem, in her own words, and she kept describing it until the tool matched the way she actually works. That back-and-forth — not the first clever prompt — is where the app came from.
+Notice what she didn't need to do: she didn't learn a programming language, she didn't hire anyone, and she didn't wait six months for a developer to become available. She described a real problem, in her own words, and she kept describing it until the tool matched the way she actually works. That back-and-forth, not the first clever prompt, is where the app came from.
 
 ### What it isn't
 
@@ -96,7 +96,7 @@ Here are the things vibe coding is *not*:
 
 **It's not a finished product on the first try.** The first version the AI gives you is a draft. Expect it to be roughly right and partly wrong. Professional developers work the same way — we build a rough version, try it, and fix it. The difference is that you'll be doing the trying and describing, and the AI will be doing the typing.
 
-**It's not free of mistakes.** AI code can look perfect and be wrong underneath. It can invent a library that doesn't exist. It can write logic that works for the first three entries and breaks on the fourth. It can leave a door open that should be locked — for example, letting anyone on the internet see your client list. I've spent my career finding exactly these kinds of problems in real systems. I'll show you the simple checks that catch most of them, in plain language, without turning you into a security expert.
+**It's not free of mistakes.** AI code can look perfect and be wrong underneath. It can invent a library that doesn't exist. It can write logic that works for the first three entries and breaks on the fourth. It can leave a door open that should be locked, for example, letting anyone on the internet see your client list. I've spent my career finding exactly these kinds of problems in real systems. I'll show you the simple checks that catch most of them, in plain language, without turning you into a security expert.
 
 **It's not a career in a weekend.** This book won't make you a software engineer. It will make you someone who can build small, useful tools for yourself and your business. That's a different — and, for most people, more useful — thing.
 
@@ -108,7 +108,7 @@ People have been able to hire a developer for decades. People have been able to 
 
 Because the hard part used to be the typing. Writing code takes years to learn, and even a simple app is hundreds or thousands of lines of it. That kept most people out. You had an idea, but you couldn't build it yourself, so you either paid someone, or you gave up, or you made do with a spreadsheet that never quite fit.
 
-AI has removed the typing barrier. It hasn't removed the thinking barrier — and it shouldn't. What you bring is the part AI can't do: you know the problem, you know the people who will use it, and you know when the result is actually useful and when it only looks useful.
+AI has removed the typing barrier. It hasn't removed the thinking barrier, and it shouldn't. What you bring is the part AI can't do: you know the problem, you know the people who will use it, and you know when the result is actually useful and when it only looks useful.
 
 That's why this book is written for non-developers, not for programmers. Programmers already know how to type. You know something more valuable for this job: what a good tool feels like in real use.
 
@@ -175,7 +175,7 @@ Then you'll spend about twenty minutes asking for fixes, one at a time. "When I 
 
 That's the hour. Describe, try, fix, try again. You won't have written a line of code, and you'll have learned more about your app in that hour than in a week of thinking about it.
 
-Don't expect the first hour to feel smooth. Expect it to feel like learning a new tool — because it is. The second hour is always easier than the first, because you already know what your app looks like, and you already know how to talk to the AI about it.
+Don't expect the first hour to feel smooth. Expect it to feel like learning a new tool, because it is. The second hour is always easier than the first, because you already know what your app looks like, and you already know how to talk to the AI about it.
 
 ### Checklist: Are you ready to start?
 
@@ -207,7 +207,7 @@ Don't worry about getting it perfect. Don't worry about whether it is "a good en
 
 Most vibe coding projects don't fail because the AI is bad. They fail because the project was too big.
 
-I've seen this my whole career, long before AI. Someone has a good idea, and they try to build the whole thing at once: the customer system *and* the invoicing *and* the website *and* the email reminders *and* the reports. Three weeks later, nothing works, and they give up — not because they couldn't build it, but because they tried to build five things and finished none of them.
+I've seen this my whole career, long before AI. Someone has a good idea, and they try to build the whole thing at once: the customer system *and* the invoicing *and* the website *and* the email reminders *and* the reports. Three weeks later, nothing works, and they give up, not because they couldn't build it, but because they tried to build five things and finished none of them.
 
 The rule for your first project is simple: **small enough to finish in a weekend, useful enough to matter on Monday.**
 
@@ -312,7 +312,7 @@ Pick the one that solves a problem you already feel. Not the one that sounds mos
 Ask yourself:
 
 - Which of these would I actually open on Monday morning?
-- Which one would save me time, or worry, this week — not someday?
+- Which one would save me time, or worry, this week, not someday?
 - Which one do I already have real examples for? (Real client names, real books, real booking requests — you'll need them to test it.)
 
 If two tracks feel close, pick the one with the fewest moving parts. A client tracker with four fields beats a booking form with payment, every time, for a first project.
@@ -325,7 +325,7 @@ Write this down, because you'll need it when the AI starts offering you extra fe
 
 **Version one does one job. Version two can do more.**
 
-When you're building, the AI will suggest things. "Would you like me to add user accounts? Email notifications? A dashboard with charts?" It means well. Say no — for now. Write the idea in a notebook under the heading "Version 2" and keep building version one.
+When you're building, the AI will suggest things. "Would you like me to add user accounts? Email notifications? A dashboard with charts?" It means well. Say no, for now. Write the idea in a notebook under the heading "Version 2" and keep building version one.
 
 Every feature you add before version one works is a feature that can break version one. Finish first. Improve second.
 
@@ -337,7 +337,7 @@ You need one AI tool to build with. You don't need the best one. You need one yo
 
 ### What if none of the tracks quite fit?
 
-That's fine — and common. Most real projects are a variation on one of these three, not an exact copy.
+That's fine, and common. Most real projects are a variation on one of these three, not an exact copy.
 
 Here's how to adapt a track without breaking the "small enough" rule.
 
@@ -358,7 +358,7 @@ If you're still unsure, describe your idea to a friend in one sentence, and watc
 - [ ] I've written down what's *not* in version one, under "Version 2."
 - [ ] I've picked one tool to build with, and I'm not going to switch tools mid-weekend.
 
-If you can't check off the first four, go back and shrink the project. Cut a feature. Cut two. A smaller finished app is worth more than a bigger unfinished one — every time.
+If you can't check off the first four, go back and shrink the project. Cut a feature. Cut two. A smaller finished app is worth more than a bigger unfinished one, every time.
 
 ### Try this now
 
@@ -388,7 +388,7 @@ Here's the secret of vibe coding, and it's not a technical secret at all.
 
 **The AI is only as good as your description.**
 
-That sounds obvious. It's not, in practice, because most of us aren't used to describing things precisely. In normal conversation, we rely on the other person to fill in the gaps. We say "you know what I mean," and often they do, because they share our context. An AI doesn't share your context. It doesn't know your business, your customers, or what "normal" looks like for you. If you don't tell it, it will guess — and its guesses will be confident, plausible, and wrong.
+That sounds obvious. It's not, in practice, because most of us aren't used to describing things precisely. In normal conversation, we rely on the other person to fill in the gaps. We say "you know what I mean," and often they do, because they share our context. An AI doesn't share your context. It doesn't know your business, your customers, or what "normal" looks like for you. If you don't tell it, it will guess, and its guesses will be confident, plausible, and wrong.
 
 The good news is that describing things well is a learnable skill, and you already do it in other parts of your life. When you give someone directions to your house, you don't say "come over." You say which road, which turn, what the house looks like, where to park. When you order a coffee, you don't say "coffee." You say the size, the milk, the sugar, hot or iced.
 
@@ -417,7 +417,7 @@ Who, what job, what they see, what happens, what done looks like. Five things. I
 
 ### A bad description, and a good one
 
-Let's see the difference. Same project — the gardener's client tracker — described two ways.
+Let's see the difference. Same project, the gardener's client tracker, described two ways.
 
 **The bad description:**
 
@@ -565,7 +565,7 @@ If the answer is no, don't worry. Go back to the part that felt unclear, add an 
 
 You now know what vibe coding is, you've picked a project small enough to finish, and you know how to describe it so the AI can build it.
 
-That's more than most people ever learn. The rest is practice — and that starts in Part 2.
+That's more than most people ever learn. The rest is practice, and that starts in Part 2.
 
 ---
 
@@ -575,7 +575,7 @@ That's more than most people ever learn. The rest is practice — and that start
 
 Part 1 was thinking. Part 2 is building.
 
-You have a project small enough to finish, and a description the AI can actually build from. Now we take that description, give it to an AI tool, and build your app — one step at a time, testing as we go.
+You have a project small enough to finish, and a description the AI can actually build from. Now we take that description, give it to an AI tool, and build your app, one step at a time, testing as we go.
 
 You won't write a line of code. You'll describe, try, fix, and try again.
 
@@ -615,7 +615,7 @@ Now, let's pick a tool and start.
 
 You need one tool to build with. Just one.
 
-That sounds simple, and it is — until you start looking. Then you find dozens of tools, all claiming to be the easiest, the fastest, the best. Videos tell you one is dead and another is the future. A friend swears by one you've never heard of. A new one appears next week.
+That sounds simple, and it is, until you start looking. Then you find dozens of tools, all claiming to be the easiest, the fastest, the best. Videos tell you one is dead and another is the future. A friend swears by one you've never heard of. A new one appears next week.
 
 Ignore most of that. For your first app, the differences between the main tools matter far less than the skill you're learning: how to describe what you want, try it, and fix it. That skill travels with you, whatever tool you use. The button-clicks don't.
 
@@ -971,7 +971,7 @@ Bring that list of three to Chapter 6. That's where we'll work through it, one f
 
 ## Hour 3–6: Adding the Features That Matter, Cutting the Ones That Don't
 
-You have a first working version. It saves. It does its one job, roughly. Now comes the part where most first projects go wrong — not because the AI fails, but because the builder adds too much, too fast.
+You have a first working version. It saves. It does its one job, roughly. Now comes the part where most first projects go wrong, not because the AI fails, but because the builder adds too much, too fast.
 
 The next three or four hours aren't about adding everything you can think of. They're about adding the few things that make the app genuinely useful, and deliberately leaving out the rest.
 
@@ -1274,7 +1274,7 @@ Here's a checklist you can use every time you think your app is finished, or eve
 - [ ] **It handles "not found."** If I search for something that's not there, it says "No results found," instead of showing a blank page or an error.
 - [ ] **It works on a phone.** I opened it on my phone, I can read it, and I can tap the buttons without tapping the wrong one.
 - [ ] **Someone else could use it.** I asked a friend to try it without explaining it first, and they could do the main job, or I wrote down where they got stuck.
-- [ ] **It's private — or I know who can see it.** I asked the AI who can see and change the data, and I understand the answer. I haven't shared the link yet, unless I know it's private.
+- [ ] **It's private, or I know who can see it.** I asked the AI who can see and change the data, and I understand the answer. I haven't shared the link yet, unless I know it's private.
 
 If you can check off all twelve, your app is in good shape. If you can't check off one, that's your next fix. Fix it, test it again, and check it off.
 
@@ -1385,7 +1385,7 @@ The same applies to "Save." When you're filling out a form, "Save" should be big
 
 **3. Leave space around things.**
 
-White space — empty space around text and buttons — isn't wasted space. It's what makes an app readable.
+White space, empty space around text and buttons, isn't wasted space. It's what makes an app readable.
 
 If everything is crammed together, your eye doesn't know where to look, and your finger doesn't know what to tap. If there's space around each item in a list, you can read the list quickly, and you can tap the right item without tapping the one next to it.
 
@@ -1516,9 +1516,9 @@ Before you finish Part 2, go through this checklist, with your app open on your 
 - [ ] I can fill out a form on my phone, with one hand, without the keyboard covering what I'm typing.
 - [ ] I asked a friend to try it on their phone, and they could do the main job without me explaining it first.
 - [ ] There are no animations, no flashing, and nothing moving that doesn't need to move.
-- [ ] It looks trustworthy and professional — like something a customer would be happy to use.
+- [ ] It looks trustworthy and professional, like something a customer would be happy to use.
 
-If you can check off most of those, your app looks decent, and it works on a phone. That's version one, finished — or very close to it.
+If you can check off most of those, your app looks decent, and it works on a phone. That's version one, finished, or very close to it.
 
 If you can't check off one or two, fix them, one at a time, using the plain-language sentences above. Don't try to fix them all at once. Fix the most important one first — usually text size, or button size, or sideways scrolling — test it on your phone, check it off, and move to the next one.
 
@@ -1556,7 +1556,7 @@ Take a moment to notice that. Show it to someone. Tell them, in one sentence, wh
 
 ## A note before you start Part 3
 
-Part 1 was thinking. Part 2 was building. Part 3 is the part most beginners skip — and the part that matters most if anyone else is ever going to use what you built.
+Part 1 was thinking. Part 2 was building. Part 3 is the part most beginners skip, and the part that matters most if anyone else is ever going to use what you built.
 
 Your app works. It saves. It does its one job, and it looks decent on a phone. Now we have to answer three questions that are easy to put off and hard to fix later:
 
@@ -1564,7 +1564,7 @@ Who can see it? Who can change it? And what happens when it breaks next week, wh
 
 None of those questions needs a technical answer. They need a plain answer, in words you understand, before you share a link with anyone. That's what this part is for.
 
-The systems that caused the most trouble in my career weren't the ones that were badly built. They were the ones that were built quickly, shared quickly, and never written down — so when something went wrong six months later, nobody could remember how they worked, who could see them, or what to do next.
+The systems that caused the most trouble in my career weren't the ones that were badly built. They were the ones that were built quickly, shared quickly, and never written down, so when something went wrong six months later, nobody could remember how they worked, who could see them, or what to do next.
 
 Your app is small. That's your advantage. You can answer these questions in an afternoon, write the answers down in your notebook, and then stop worrying about them.
 
@@ -1581,7 +1581,7 @@ A real app is one that someone else can open, that remembers things, that does t
 Here's the shape of it:
 
 - **Chapter 9:** Make it private, share it safely, and know what you're sharing.
-- **Chapter 10:** Let real people try it, without letting them break it — and without letting their feedback break you.
+- **Chapter 10:** Let real people try it, without letting them break it, and without letting their feedback break you.
 - **Chapter 11:** Come back to it in a week, or a month, and fix it, even though you didn't write the code.
 - **Chapter 12:** Decide what's next — a better version, a second app, or a job for a real developer — and how to tell the difference.
 
@@ -1692,13 +1692,13 @@ If you're the only person who uses the list part of your app, you don't need a l
 
 If other people need to use the app, and you need to know who they are, then logins start to make sense. For example, if three teachers all need to add to the same class list, and you need to know which teacher added what, a login helps. If a customer needs to see their own bookings, and only their own bookings, a login helps.
 
-But logins also add work. Someone has to create the accounts. Someone has to reset the password when someone forgets it. Someone has to decide what happens when someone leaves. For a first app, with one or two users, that someone is you — and you have better things to do.
+But logins also add work. Someone has to create the accounts. Someone has to reset the password when someone forgets it. Someone has to decide what happens when someone leaves. For a first app, with one or two users, that someone is you, and you have better things to do.
 
 So, for version one: **no logins, unless the app can't work without them.** Keep the private part private by not sharing its link. Share only the form part, if there's one. Write "Add logins?" on your version-two list, and come back to it when you have a real reason, not a theoretical one.
 
 If the AI suggests adding logins, say: "Thank you, but not yet. Please keep it simple for now. I'll ask for logins later, if I need them." That's the same sentence you used in Chapter 6, and it still works.
 
-One practical note: if you do ever add logins, don't use the same password you use for your email or your bank. Use a different password, write it down somewhere safe — not in the app itself — and tell the people who need it in person, or by a message you trust, not by posting it somewhere public. That sounds obvious, and it's the thing people get wrong most often.
+One practical note: if you do ever add logins, don't use the same password you use for your email or your bank. Use a different password, write it down somewhere safe, not in the app itself, and tell the people who need it in person, or by a message you trust, not by posting it somewhere public. That sounds obvious, and it's the thing people get wrong most often.
 
 ### The share checklist — do this before you send any link
 
@@ -1733,7 +1733,7 @@ You aren't the first person to do this, and you won't be the last. I've seen it 
 
 ### Try this now
 
-Before you read Chapter 10, do the share checklist above — for real, with your app open.
+Before you read Chapter 10, do the share checklist above, for real, with your app open.
 
 Ask the AI the question at the start of this chapter, write the answers in your notebook, and try opening your link the way a stranger would. If you find something you don't like, fix that one thing before you move on.
 
@@ -1761,7 +1761,7 @@ This is the part of building that feels most personal, and therefore the part pe
 
 Here's what I've learned: the feedback that stings a little is usually the feedback that helps most. The feedback that says "it's great" and nothing else helps least. Your job in this chapter is to ask for the first kind, and to hear it without defending your app.
 
-And your other job — just as important — is to let people try your app without letting them break it. That means thinking, before you invite them in, about what they can change, what they can delete, and what happens if they do.
+And your other job, just as important, is to let people try your app without letting them break it. That means thinking, before you invite them in, about what they can change, what they can delete, and what happens if they do.
 
 ### Start with one person, then three, then more
 
@@ -1779,7 +1779,7 @@ Write it down. Don't fix anything yet. Just write it down.
 **Three people: your real users.**
 Now pick three people who are actually like the people who will use the app. For the gardener, that might be three real clients, or three fellow gardeners. For the book collector, three friends who also collect books. For the pottery studio, three customers who have booked a class before.
 
-Give them the same clear instruction: do the main job, with a real example, and tell you where they got stuck. Don't explain the app to them first. If you have to explain it, the app isn't clear enough yet — and that's useful information, not a failure.
+Give them the same clear instruction: do the main job, with a real example, and tell you where they got stuck. Don't explain the app to them first. If you have to explain it, the app isn't clear enough yet, and that's useful information, not a failure.
 
 Ask them each the same three questions, afterwards:
 
@@ -1811,13 +1811,13 @@ And here's a question that helps more than any other, if you can bear to ask it:
 
 People are polite. They won't tell you your app is confusing unless you ask them directly, and unless you make it clear that you want to know. Say it plainly: "Please tell me the confusing part. I need to know, so I can fix it. I won't be offended."
 
-Then — and this is the hard part — don't argue with the answer. Don't say "Oh, but you just need to click there." If they couldn't find where to click, the app isn't clear enough. That's the feedback. Write it down. Thank them. Fix it later, when you aren't in the middle of watching them struggle.
+Then, and this is the hard part, don't argue with the answer. Don't say "Oh, but you just need to click there." If they couldn't find where to click, the app isn't clear enough. That's the feedback. Write it down. Thank them. Fix it later, when you aren't in the middle of watching them struggle.
 
 I've sat in rooms, more times than I can count, while someone tried to use a system I built and got stuck on something I thought was obvious. It's humbling, every time. It's also the most useful hour you'll spend on your app. The person who gets stuck isn't stupid. They're showing you where your app isn't clear. That's a gift.
 
 ### How to protect your app while people try it
 
-Letting people try your app isn't the same as letting them change it however they like. Before you invite anyone in, think about what they should be able to do — and what they shouldn't.
+Letting people try your app isn't the same as letting them change it however they like. Before you invite anyone in, think about what they should be able to do, and what they shouldn't.
 
 **Make a copy, or use test entries, first.**
 The safest way to let someone try your app is to let them try it with test entries, not with your real data. Ask them to add "Test Client" or "Test Book," and delete it afterwards. That way, if they do something odd — and they will, because that's what testing is for — your real clients, your real books, and your real bookings are safe.
@@ -1840,7 +1840,7 @@ Write down, in your notebook, after each tester: who tried it, what they did, wh
 
 **The book collector's collection:** Watch for someone changing a shelf, or deleting a book, or adding ten test books and leaving them there. Ask testers to add one test book, and delete it, and tell you if the delete worked. If they say "I deleted it, but it's still there," that's a bug, not a mistake. Write it down.
 
-**The pottery studio's booking form:** Watch for test bookings cluttering up your real list. Ask testers to put "TEST" in the name field, so you can spot them easily and delete them. If a tester submits a booking and doesn't see a confirmation message, that's the most important bug to fix — because a real customer who doesn't see a confirmation will think the booking didn't work, and will either submit it again, or give up.
+**The pottery studio's booking form:** Watch for test bookings cluttering up your real list. Ask testers to put "TEST" in the name field, so you can spot them easily and delete them. If a tester submits a booking and doesn't see a confirmation message, that's the most important bug to fix, because a real customer who doesn't see a confirmation will think the booking didn't work, and will either submit it again, or give up.
 
 ### What to do with the feedback — the three piles
 
@@ -1877,7 +1877,7 @@ That does two things. It shows them their time wasn't wasted, and it invites the
 
 If someone's feedback was hard to hear — if they found a big problem, or if they said the app was confusing — thank them especially. They did the brave thing. They told you the truth when it would have been easier to say "it's great." That's the person you want testing your next version, too.
 
-And don't ask the same person to test every version, forever. Rotate your testers. A fresh pair of eyes sees things a familiar tester no longer notices, because the familiar tester has learned how your app works, even if it's confusing. A new tester hasn't learned it yet — and that's exactly what you need.
+And don't ask the same person to test every version, forever. Rotate your testers. A fresh pair of eyes sees things a familiar tester no longer notices, because the familiar tester has learned how your app works, even if it's confusing. A new tester hasn't learned it yet, and that's exactly what you need.
 
 ### When feedback hurts — and what to do about it
 
@@ -1910,7 +1910,7 @@ If you can check off most of those, you have useful feedback, and you've used it
 
 ### Try this now
 
-Pick your one friendly tester, and send them the link today — with a clear instruction, and a test entry to add.
+Pick your one friendly tester, and send them the link today, with a clear instruction, and a test entry to add.
 
 Write down, before you send it: "What's the one job I want them to do?" and "What are the three questions I'll ask them afterwards?"
 
@@ -1928,7 +1928,7 @@ You built your app on a weekend. It worked, you shared it, and you got feedback.
 
 Now you open it again, and something is wrong. Or you want to add a small feature. Or a customer tells you the booking form isn't working. And you stare at the screen and think: "I built this, but I don't remember how. I didn't write this code. How am I supposed to fix it?"
 
-That feeling is normal. It's also fixable. This chapter is about how to come back to an app you built with AI, understand it again quickly, and fix it — without having to learn to code, and without having to rebuild it from scratch.
+That feeling is normal. It's also fixable. This chapter is about how to come back to an app you built with AI, understand it again quickly, and fix it, without having to learn to code, and without having to rebuild it from scratch.
 
 The secret isn't memory. It's notes. If you kept the notebook I've been asking you to keep all through this book, coming back is ten times easier. If you didn't keep it, start now, and this chapter will still work — it will just take a little longer the first time.
 
@@ -2036,7 +2036,7 @@ That's four lines, over five weeks. It tells you, in a glance, what the app does
 
 Keep the log in your notebook, or in a simple document on your computer, or in a note on your phone. Pick one place, and use it every time you change something. Write the date, what you changed, and whether the save test passed. That's enough.
 
-If you hire a real developer later — and we'll talk about that in Chapter 12 — show them the log. It will save them an hour of guessing, and it will save you money, because they won't have to reverse-engineer your app from scratch. A log is the cheapest insurance you can buy for a small app.
+If you hire a real developer later, and we'll talk about that in Chapter 12, show them the log. It will save them an hour of guessing, and it will save you money, because they won't have to reverse-engineer your app from scratch. A log is the cheapest insurance you can buy for a small app.
 
 ### What breaks most often after a break — and what to check first
 
@@ -2061,14 +2061,14 @@ Don't rebuild the app because you've forgotten how it works. Re-read your notes,
 - [ ] I have my project statement, my description, and my notebook, in one place I can find.
 - [ ] I've written down which tool I used, which email I signed in with, and what the project is called.
 - [ ] I did the ten-minute test, with real examples, before I changed anything.
-- [ ] I did the save test, and it passed — or I fixed it first.
+- [ ] I did the save test, and it passed, or I fixed it first.
 - [ ] I asked the AI to explain the app to me in plain words, and I wrote down the explanation in my own words.
 - [ ] I fixed one thing at a time, testing each fix, and I wrote down what I fixed.
 - [ ] I updated my log, with the date, what I changed, and whether the save test passed.
 - [ ] I did the share checklist from Chapter 9 again, if I changed anything about who can see the app.
 - [ ] I haven't deleted the old conversation or the old version, until the new version works and I've tested it.
 
-If you can check off most of those, you can come back to your app in a month and fix it. That's a real skill, and it's one most people never learn — because they never write anything down.
+If you can check off most of those, you can come back to your app in a month and fix it. That's a real skill, and it's one most people never learn, because they never write anything down.
 
 ### Try this now
 
@@ -2092,7 +2092,7 @@ You've built an app. You've shared it safely. You've got feedback, fixed the pro
 
 There are three good answers, and one bad one. The bad one is: build a bigger, more complicated app, right away, because the first one worked. The good ones are: make the first app better, build a second small app, or hire a real developer for the job that's too big for vibe coding.
 
-This chapter will help you tell those apart, so you spend your time — and your money — on the right one.
+This chapter will help you tell those apart, so you spend your time, and your money, on the right one.
 
 ### Option 1: Make the first app better
 
@@ -2106,7 +2106,7 @@ Here's how to decide what "better" means. Ask yourself, and ask your users:
 
 Pick one, not three. Build it, test it, and see if it helps. If it does, pick the next one. If it doesn't, put it back on the version-two list, and pick a different one.
 
-Here's what "better" looks like, for each track — and what it doesn't look like.
+Here's what "better" looks like, for each track, and what it doesn't look like.
 
 **For the gardener's client tracker:**
 Better might mean: a simple way to see, at a glance, who's overdue, without having to scroll through the whole list. Or a bigger notes box, so you can see the whole note. Or a way to add a visit with today's date already filled in, so you don't have to pick it every time.
@@ -2125,7 +2125,7 @@ Better doesn't mean: taking payment online, automatic calendar syncing, and remi
 
 The rule is the same as in Chapter 6: **version one does one job. Version two can do more.** "Better" means doing the one job better, not doing five jobs at once.
 
-A practical test: if you stopped improving the app right now, could you use it every day, for its one job, without working around it? If yes, it's good enough for now. Use it for a few weeks, write down what annoys you, and then improve the most annoying thing. That list — the things that annoy you in real use — is a better guide to what to build next than any list of features you thought of on the first day.
+A practical test: if you stopped improving the app right now, could you use it every day, for its one job, without working around it? If yes, it's good enough for now. Use it for a few weeks, write down what annoys you, and then improve the most annoying thing. That list, the things that annoy you in real use, is a better guide to what to build next than any list of features you thought of on the first day.
 
 ### Option 2: Build a second small app
 
@@ -2140,7 +2140,7 @@ Here's how to tell whether your second idea is a good second app, or a version t
 
 For example: the gardener has a client tracker. She also wants a way to track her plants — what she planted where, when to water them, when to prune them. That's a second app. It's a different list, for a different job. She can build it the same way, in a weekend, using the same skills.
 
-The book collector has a book collection app. She also wants a way to track the books she has lent to friends, and when they're due back. That's version two of the first app, not a second app — because it uses the same books, the same list, and the same information. She should add it to the first app, when she's ready, not build a whole new one.
+The book collector has a book collection app. She also wants a way to track the books she has lent to friends, and when they're due back. That's version two of the first app, not a second app, because it uses the same books, the same list, and the same information. She should add it to the first app, when she's ready, not build a whole new one.
 
 The pottery studio owner has a booking form. She also wants a simple way to track which glazes she has in stock, and when to order more. That's a second app. It's a different list, for a different job. She can build it the same way.
 
@@ -2150,7 +2150,7 @@ And keep the two apps separate in your notebook. Give each one its own project s
 
 ### Option 3: Hire a real developer — and when to do it
 
-This is the option people are most nervous about, and the one they most often get wrong — in both directions. Some people hire a developer too soon, for a job they could have done themselves in a weekend. Some people wait too long, and spend months trying to vibe-code something that really needs a professional.
+This is the option people are most nervous about, and the one they most often get wrong, in both directions. Some people hire a developer too soon, for a job they could have done themselves in a weekend. Some people wait too long, and spend months trying to vibe-code something that really needs a professional.
 
 Here's the honest answer, after 45 years: **vibe coding is for small, simple apps. A real developer is for apps that are big, complicated, or risky.**
 
@@ -2172,7 +2172,7 @@ Here's how to tell which one you have.
 
 - **Your app is small, and it works.** If your client tracker works, and you use it every day, you don't need a developer to rebuild it "properly." It's already proper. It does its job. Leave it alone, and use it.
 
-- **You haven't tried it yourself yet.** If you have an idea, but you haven't built a first version, build the first version first — with AI, in a weekend. That first version will teach you what you actually need, what you don't need, and what to ask a developer for, if you do hire one. A developer will do a better job if you can show them a working first version, and say "I want this, but better, and with payments," than if you say "I have an idea for an app" and nothing else.
+- **You haven't tried it yourself yet.** If you have an idea, but you haven't built a first version, build the first version first, with AI, in a weekend. That first version will teach you what you actually need, what you don't need, and what to ask a developer for, if you do hire one. A developer will do a better job if you can show them a working first version, and say "I want this, but better, and with payments," than if you say "I have an idea for an app" and nothing else.
 
 - **You think a developer will make it "professional" by making it bigger.** Bigger isn't more professional. A small app that does one job well is more professional than a big app that does five jobs badly. If a developer suggests adding a dashboard, user accounts, and a mobile app, all at once, ask them why, and what problem each one solves for a real person. If they can't answer in plain words, they aren't the right developer for you.
 
@@ -2216,7 +2216,7 @@ Here are the projects to avoid, at least for now, however tempting they sound.
 
 - [ ] I can use my first app every day, for its one job, without working around it.
 - [ ] I have a version-two list, with the most useful improvement at the top.
-- [ ] I've decided: improve the first app, build a second small app, or hire a developer — and I know why.
+- [ ] I've decided: improve the first app, build a second small app, or hire a developer, and I know why.
 - [ ] If I'm improving the first app, I've picked one improvement, not five.
 - [ ] If I'm building a second app, it's a different list, for a different job, small enough to finish in a weekend.
 - [ ] If I'm hiring a developer, I have a working first version, a notebook, and a log to show them, and I can describe the one job I want them to do, in one sentence.
@@ -2247,7 +2247,7 @@ That first step is how a next project starts. Not with a big plan, and not with 
 
 ## Closing: What You Built, and What Comes Next
 
-You started this book without knowing how to code. You finish it with a real app — one that someone else can open, that remembers things, that does the job you built it for, and that you can explain in one sentence.
+You started this book without knowing how to code. You finish it with a real app, one that someone else can open, that remembers things, that does the job you built it for, and that you can explain in one sentence.
 
 That's not a small thing. Most people who have an idea for an app never build it. They think about it. They talk about it. They wait for the right time, or the right person, or the right course. You built it. In a weekend. Without writing a line of code.
 
@@ -2283,7 +2283,7 @@ Use this checklist at the end of the book, or at the end of any project, to chec
 - [ ] It does one main job, and I can test it myself in five minutes with real examples.
 - [ ] I would use it next week.
 - [ ] I've written down what's *not* in version one, under "Version 2."
-- [ ] I have a description that says who it's for, what the one job is, what they see first, what happens when they do things, and what "done" looks like — with at least one real example.
+- [ ] I have a description that says who it's for, what the one job is, what they see first, what happens when they do things, and what "done" looks like, with at least one real example.
 - [ ] I've used plain words, not technical words I'm not sure about.
 
 ### Part 2 — The Build Weekend

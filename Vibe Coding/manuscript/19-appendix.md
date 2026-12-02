@@ -10,7 +10,7 @@ Use this checklist at the end of the book, or at the end of any project, to chec
 - [ ] It does one main job, and I can test it myself in five minutes with real examples.
 - [ ] I would use it next week.
 - [ ] I've written down what's *not* in version one, under "Version 2."
-- [ ] I have a description that says who it's for, what the one job is, what they see first, what happens when they do things, and what "done" looks like — with at least one real example.
+- [ ] I have a description that says who it's for, what the one job is, what they see first, what happens when they do things, and what "done" looks like, with at least one real example.
 - [ ] I've used plain words, not technical words I'm not sure about.
 
 ### Part 2 — The Build Weekend

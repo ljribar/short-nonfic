@@ -14,7 +14,7 @@ Vibe coding changes that, if you use it right. It won't do your thinking for you
 
 This book won't teach you to be a programmer. It will teach you to be a builder: someone who can take a small, real problem, describe it clearly, and end the weekend with a working app you can actually show someone.
 
-No jargon without an explanation. No step you're expected to already know. If something breaks — and it will — we'll fix it together.
+No jargon without an explanation. No step you're expected to already know. If something breaks, and it will, we'll fix it together.
 
 — L. J. Ribar
 

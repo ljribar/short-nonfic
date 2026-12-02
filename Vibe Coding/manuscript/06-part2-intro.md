@@ -4,7 +4,7 @@
 
 Part 1 was thinking. Part 2 is building.
 
-You have a project small enough to finish, and a description the AI can actually build from. Now we take that description, give it to an AI tool, and build your app — one step at a time, testing as we go.
+You have a project small enough to finish, and a description the AI can actually build from. Now we take that description, give it to an AI tool, and build your app, one step at a time, testing as we go.
 
 You won't write a line of code. You'll describe, try, fix, and try again.
 
