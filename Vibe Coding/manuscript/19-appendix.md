@@ -40,7 +40,7 @@ Use this checklist at the end of the book, or at the end of any project, to chec
 - [ ] I removed test entries, and I did the save test again after the last change.
 - [ ] I tried opening the link the way a stranger would, and I wrote down who can see what, and the date I checked.
 - [ ] I shared the app with one trusted person first, then with three real users, with a clear instruction.
-- [ ] I asked the same three questions afterwards: easiest, hardest, would you use it again?
+- [ ] I asked the same three questions afterward: easiest, hardest, would you use it again?
 - [ ] I sorted feedback into three piles: fix now, fix soon, version two — and I fixed Pile 1 first.
 - [ ] I thanked each tester by name, and told them what I did with their feedback.
 - [ ] I keep a log, with dates, of what I changed and whether the save test passed.
@@ -51,4 +51,4 @@ Use this checklist at the end of the book, or at the end of any project, to chec
 
 You have a real app. You built it. You tested it. You shared it safely. You know how to keep it working, and you know what's next.
 
-Now go and use it.
+Now go use it.

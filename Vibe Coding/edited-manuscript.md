@@ -593,7 +593,7 @@ This is the part where your app stops being an idea on paper and starts being so
 
 We'll go slowly, on purpose. The weekend isn't a race. It's a shape: a few focused hours, with breaks, where you build one small thing and finish it.
 
-Here's the shape of the weekend, so you know where you're at any point:
+Here's the shape of the weekend, so you know where you are at any point:
 
 - **Friday evening, or Saturday morning — Chapter 4:** Pick one tool, set up your project in one place, and stop shopping for tools.
 - **Saturday, first two hours — Chapter 5:** Paste in your description, get a first working version, and test whether it saves.
@@ -621,7 +621,7 @@ Ignore most of that. For your first app, the differences between the main tools 
 
 This chapter will help you pick one tool, set it up right, and then — just as important — stop looking at other tools until your app works.
 
-### The three kinds of tool you will meet
+### The three kinds of tools you'll meet
 
 You don't need to know all the tools. You need to know the three kinds, so you can recognize what you're looking at.
 
@@ -672,7 +672,7 @@ New tools will appear while you're building. Let them. Your app won't get better
 
 ### What to ignore for now
 
-There's a lot of noise around AI tools, and most of it's not useful for a first project. Here's what to ignore, at least until version one works.
+There's a lot of noise around AI tools, and most of it isn't useful for a first project. Here's what to ignore, at least until version one works.
 
 **Ignore the new tool of the week.** There will always be a new one. It will always be described as a game-changer. It might be, for someone else, for a different project. For you, this weekend, it's a distraction.
 
@@ -725,7 +725,7 @@ Don't switch tools because a video told you to, or because someone else's app lo
 
 Tools change fast. Buttons move. Names change. Features appear and disappear. Prices change. That's frustrating, and it's normal for new technology.
 
-This book doesn't give you button-by-button instructions for one tool on one day, because a book that does that's out of date the week the button moves. Instead, it teaches you the process: describe, try, fix, try again. That process works in any tool, even when the buttons move.
+This book doesn't give you button-by-button instructions for one tool on one day, because a book like that is out of date the week the button moves. Instead, it teaches you the process: describe, try, fix, try again. That process works in any tool, even when the buttons move.
 
 If you open your tool and it looks different from a video you watched last week, don't panic. Look for the same ideas in different places: where do I type my description? Where do I see the app? Where do I ask for a fix? Those three places are always there, even if they have moved.
 
@@ -911,7 +911,7 @@ If your app does those five things, you have a first working version. That's mor
 
 It doesn't need to do anything else yet. It doesn't need a dashboard. It doesn't need user accounts. It doesn't need charts. It doesn't need to be beautiful. It needs to work, for one job, for one person, with real examples.
 
-If your app doesn't do those five things yet, that's also fine. You aren't behind. You're in the middle of the first two hours. Keep going, one fix at a time, and you'll get there. If you run out of time today, stop, write down where you're in your notebook, and come back tomorrow. The app will still be there, in the same conversation, waiting for you.
+If your app doesn't do those five things yet, that's also fine. You aren't behind. You're in the middle of the first two hours. Keep going, one fix at a time, and you'll get there. If you run out of time today, stop, write down where you are in your notebook, and come back tomorrow. The app will still be there, in the same conversation, waiting for you.
 
 ### What to do if nothing works
 
@@ -975,7 +975,7 @@ You have a first working version. It saves. It does its one job, roughly. Now co
 
 The next three or four hours aren't about adding everything you can think of. They're about adding the few things that make the app genuinely useful, and deliberately leaving out the rest.
 
-Think of it like furnishing a room. You have the walls up and the roof on. Now you need a table, chairs, and a light. You don't need a chandelier, a piano, and a home cinema on the same day. Get the room usable first. You can add the piano later.
+Think of it like furnishing a room. You have the walls up and the roof on. Now you need a table, chairs, and a light. You don't need a chandelier, a piano, and a home theater on the same day. Get the room usable first. You can add the piano later.
 
 ### Start with your list of three
 
@@ -1121,7 +1121,7 @@ For the book collector: can you add a book in under a minute, find it by searchi
 
 For the pottery studio: can a customer submit a booking, can you see it in date order, can you mark it confirmed, and does the customer know it worked? If yes, version one is done.
 
-If you can do that, stop adding features. You have a working app. The next chapter is about testing it like a real user, and the chapter after that's about making it look decent. Don't add more features now. Use what you have, find what's wrong with it by using it, and fix that. That's more useful than adding a feature you haven't tested.
+If you can do that, stop adding features. You have a working app. The next chapter is about testing it like a real user, and the chapter after that is about making it look decent. Don't add more features now. Use what you have, find what's wrong with it by using it, and fix that. That's more useful than adding a feature you haven't tested.
 
 ### Checklist: Is version one taking shape?
 
@@ -1674,7 +1674,7 @@ Some information should never go into a first app, however convenient it would b
 
 **Don't put in full financial details.** No bank account numbers. No card numbers. No routing numbers. Your app isn't a bank, and it shouldn't hold bank information. If you need to take a payment, use a proper payment service, and keep the payment separate from your app. We'll talk about when to hire a real developer for that in Chapter 12. For now, leave payments out.
 
-**Don't put in alarm codes, key codes, or gate codes in plain text.** The gardener's notes might say "key under the third flowerpot" — and that's exactly the kind of useful note that shouldn't be visible to anyone but you. If your app is private to you, a note like that's fine, in the same way a note on your paper calendar is fine. If your app is shared with anyone else, take those details out. Ask yourself: if this list were printed out and left on a bus, what would I be embarrassed or worried about? Take that out, or make the list private.
+**Don't put in alarm codes, key codes, or gate codes in plain text.** The gardener's notes might say "key under the third flowerpot" — and that's exactly the kind of useful note that shouldn't be visible to anyone but you. If your app is private to you, a note like that is fine, in the same way a note on your paper calendar is fine. If your app is shared with anyone else, take those details out. Ask yourself: if this list were printed out and left on a bus, what would I be embarrassed or worried about? Take that out, or make the list private.
 
 **Don't put in other people's information without thinking about it.** Your clients gave you their phone numbers so you could do your job, not so you could put them in an app that anyone can see. Your friends didn't agree to have their addresses shared. Before you add someone else's details, ask: would they be comfortable if they knew where this information was, and who could see it? If you aren't sure, ask them. If you can't ask them, leave it out, or keep the app strictly private to you.
 
@@ -1727,7 +1727,7 @@ This happens. You shared a link, and then you realized the whole client list was
 2. **Ask the AI, right away:** "Please make this app private immediately, so only I can see it. How do I turn off the link I already shared?" Do what it tells you, and check that the link no longer works by opening it in a private window, or asking a friend to try it.
 3. **If you can't turn it off, ask the AI to make a copy of the app that's private, and stop using the old link.** You may have to rebuild the sharing part, but that's better than leaving a public link live.
 4. **Tell the people whose information was visible, if it was.** This is uncomfortable, and it's the right thing to do. "I shared a link by mistake, and for a short time your name and phone number were visible to anyone with the link. I have turned it off now. I'm sorry." Most people will understand a mistake, honestly explained. They won't understand being kept in the dark.
-5. **Write down what happened, in your notebook, and what you'll do differently next time.** That note is what stops the same mistake happening again.
+5. **Write down what happened, in your notebook, and what you'll do differently next time.** That note is what keeps the same mistake from happening again.
 
 You aren't the first person to do this, and you won't be the last. I've seen it happen in professional systems, with teams of people checking. What matters isn't that it never happens. What matters is that you notice it, fix it quickly, and tell the people affected.
 
@@ -1781,7 +1781,7 @@ Now pick three people who are actually like the people who will use the app. For
 
 Give them the same clear instruction: do the main job, with a real example, and tell you where they got stuck. Don't explain the app to them first. If you have to explain it, the app isn't clear enough yet, and that's useful information, not a failure.
 
-Ask them each the same three questions, afterwards:
+Afterward, ask each of them the same three questions:
 
 1. "What was the easiest thing to do?"
 2. "What was the hardest thing to do, or the most confusing?"
@@ -1802,7 +1802,7 @@ Here are questions that do help. Use them, word for word if you like:
 - "What did you expect to happen when you clicked that, and what actually happened?"
 - "Is there anything you wanted to do that you couldn't find how to do?"
 - "What would you change, if you could change one thing?"
-- "Would you use this again? What would stop you using it?"
+- "Would you use this again? What would keep you from using it?"
 - "What's missing — what did you look for that wasn't there?"
 
 And here's a question that helps more than any other, if you can bear to ask it:
@@ -1820,7 +1820,7 @@ I've sat in rooms, more times than I can count, while someone tried to use a sys
 Letting people try your app isn't the same as letting them change it however they like. Before you invite anyone in, think about what they should be able to do, and what they shouldn't.
 
 **Make a copy, or use test entries, first.**
-The safest way to let someone try your app is to let them try it with test entries, not with your real data. Ask them to add "Test Client" or "Test Book," and delete it afterwards. That way, if they do something odd — and they will, because that's what testing is for — your real clients, your real books, and your real bookings are safe.
+The safest way to let someone try your app is to let them try it with test entries, not with your real data. Ask them to add "Test Client" or "Test Book," and delete it afterward. That way, if they do something odd — and they will, because that's what testing is for — your real clients, your real books, and your real bookings are safe.
 
 If your tool lets you make a copy of the app for testing, use that. Call it "Test — Gardening Clients" or "Test — Book Collection," and share the copy, not the original. Then, when you've fixed the problems the testers found, you can make the same fixes in the original. That takes a little longer, and it's much safer.
 
@@ -1849,7 +1849,7 @@ After you have feedback from three people, you'll have a list of things to fix. 
 Put each piece of feedback into one of three piles:
 
 **Pile 1: Fix now.**
-This is a bug, or something that stops a real person doing the main job. The Save button does nothing. The search doesn't find a client. The confirmation message doesn't appear. A tester couldn't do the main job at all.
+This is a bug, or something that keeps a real person from doing the main job. The Save button does nothing. The search doesn't find a client. The confirmation message doesn't appear. A tester couldn't do the main job at all.
 
 Fix these first, one at a time, in order of importance, using the bug report structure from Chapter 7. Don't move on to Pile 2 until Pile 1 is empty, or you'll be polishing an app that doesn't work.
 
@@ -1886,7 +1886,7 @@ It will hurt, at least once. Someone will say your app is confusing, or ugly, or
 Here's what I do when feedback hurts:
 
 1. **Write it down, word for word, and put the notebook down.** Don't reply immediately. Don't fix it immediately. Let it sit for an hour, or a day.
-2. **Come back, and read it as if someone else had received it.** Is it true? Is there a specific problem in there, underneath the hurt? Usually, there's. "It's confusing" usually means "I couldn't find the Add button." That's fixable.
+2. **Come back, and read it as if someone else had received it.** Is it true? Is there a specific problem in there, underneath the hurt? Usually there is. "It's confusing" usually means "I couldn't find the Add button." That's fixable.
 3. **Fix the specific problem, not the feeling.** You can't fix "it's confusing" in general. You can fix "the Add button is hard to find." Fix that one thing, test it, and move on.
 4. **Thank the person.** Even if it hurt. Especially if it hurt. They told you something you needed to know.
 
@@ -1894,11 +1894,11 @@ Don't throw the app away because one person didn't like it. Don't rebuild it fro
 
 Your app doesn't need to please everyone. It needs to do one job, for a real person, reliably. If it does that, the feedback that matters is the feedback that helps it do that job better. The rest is noise, however kindly meant.
 
-### Checklist: Have I got useful feedback?
+### Checklist: Did I get useful feedback?
 
 - [ ] I shared the app with one trusted person first, and I watched (or asked) what they did.
 - [ ] I then shared it with three real users, with a clear instruction: do the main job with a real example.
-- [ ] I asked the same three questions afterwards: easiest, hardest, would you use it again?
+- [ ] I asked the same three questions afterward: easiest, hardest, would you use it again?
 - [ ] I asked testers to use test entries only, and not to delete or change real entries.
 - [ ] I checked the app after each tester, and did the save test again.
 - [ ] I sorted the feedback into three piles: fix now, fix soon, version two.
@@ -1912,7 +1912,7 @@ If you can check off most of those, you have useful feedback, and you've used it
 
 Pick your one friendly tester, and send them the link today, with a clear instruction, and a test entry to add.
 
-Write down, before you send it: "What's the one job I want them to do?" and "What are the three questions I'll ask them afterwards?"
+Write down, before you send it: "What's the one job I want them to do?" and "What are the three questions I'll ask them afterward?"
 
 Then send it. Don't wait until the app is perfect. It will never feel perfect to you. It's ready to be tested when it does its one job, saves, and is private. That's now.
 
@@ -1994,7 +1994,7 @@ One warning: the AI may explain your app confidently and incorrectly. It may say
 
 The rule from Part 2 still applies, and it applies even more now that you've been away for a while: **change one thing at a time, test it, and only then change the next thing.**
 
-It's tempting, when you come back after a week, to fix five things at once, and to add the two features you thought of in the meantime. Resist that. Fix the most important thing first — usually, the thing that stops a real person doing the main job — test it, check it off, and then fix the next thing.
+It's tempting, when you come back after a week, to fix five things at once, and to add the two features you thought of in the meantime. Resist that. Fix the most important thing first — usually, the thing that keeps a real person from doing the main job — test it, check it off, and then fix the next thing.
 
 Here's a good order for a return visit:
 
@@ -2190,7 +2190,7 @@ Say: "I have a client tracker that works. I want you to add one thing: taking pa
 A good developer will explain what they're going to do, in words you understand, without jargon. If they can't, or if they make you feel stupid for asking, they aren't the right developer for you. You've spent a whole book learning to describe things clearly. Expect the same from them.
 
 **4. Agree, in writing, what "done" looks like.**
-Use the same "what does done look like" from Chapter 3. "When a customer pays, I see the payment in the list, the customer sees a confirmation, and the money arrives in my account. I can test it with a real payment, and it works." Write that down, and agree it before they start. That's your test, at the end, for whether the job is finished.
+Use the same "what does done look like" from Chapter 3. "When a customer pays, I see the payment in the list, the customer sees a confirmation, and the money arrives in my account. I can test it with a real payment, and it works." Write that down, and agree on it before they start. That's your test, at the end, for whether the job is finished.
 
 **5. Ask who owns the code, and what happens if they disappear.**
 This is important, and people forget to ask it. If a developer builds something for you, who owns it? Can you take it to another developer if the first one stops replying? Will they write down how it works, so someone else can fix it? Get the answers in writing, before you pay. A good developer will be happy to answer. A developer who won't answer is telling you something.
@@ -2263,7 +2263,7 @@ That's the whole book, in six sentences. Everything else is detail.
 
 Your app will change. Tools will change. AI will change, faster than any of us can predict. Those six sentences will still work, because they aren't about a tool. They're about how to build something useful, for a real person, and finish it.
 
-So, go and use your app. Show it to someone. Tell them, in one sentence, what it does. Then, when you're ready, build the next thing — a better version, a second app, or a job for a developer. You know how to start now. You've done it once. You can do it again.
+So go use your app. Show it to someone. Tell them, in one sentence, what it does. Then, when you're ready, build the next thing — a better version, a second app, or a job for a developer. You know how to start now. You've done it once. You can do it again.
 
 Thank you for building with me.
 
@@ -2313,7 +2313,7 @@ Use this checklist at the end of the book, or at the end of any project, to chec
 - [ ] I removed test entries, and I did the save test again after the last change.
 - [ ] I tried opening the link the way a stranger would, and I wrote down who can see what, and the date I checked.
 - [ ] I shared the app with one trusted person first, then with three real users, with a clear instruction.
-- [ ] I asked the same three questions afterwards: easiest, hardest, would you use it again?
+- [ ] I asked the same three questions afterward: easiest, hardest, would you use it again?
 - [ ] I sorted feedback into three piles: fix now, fix soon, version two — and I fixed Pile 1 first.
 - [ ] I thanked each tester by name, and told them what I did with their feedback.
 - [ ] I keep a log, with dates, of what I changed and whether the save test passed.
@@ -2324,4 +2324,4 @@ Use this checklist at the end of the book, or at the end of any project, to chec
 
 You have a real app. You built it. You tested it. You shared it safely. You know how to keep it working, and you know what's next.
 
-Now go and use it.
+Now go use it.

@@ -16,7 +16,7 @@ That's the whole book, in six sentences. Everything else is detail.
 
 Your app will change. Tools will change. AI will change, faster than any of us can predict. Those six sentences will still work, because they aren't about a tool. They're about how to build something useful, for a real person, and finish it.
 
-So, go and use your app. Show it to someone. Tell them, in one sentence, what it does. Then, when you're ready, build the next thing — a better version, a second app, or a job for a developer. You know how to start now. You've done it once. You can do it again.
+So go use your app. Show it to someone. Tell them, in one sentence, what it does. Then, when you're ready, build the next thing — a better version, a second app, or a job for a developer. You know how to start now. You've done it once. You can do it again.
 
 Thank you for building with me.
 

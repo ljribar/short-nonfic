@@ -22,7 +22,7 @@ This is the part where your app stops being an idea on paper and starts being so
 
 We'll go slowly, on purpose. The weekend isn't a race. It's a shape: a few focused hours, with breaks, where you build one small thing and finish it.
 
-Here's the shape of the weekend, so you know where you're at any point:
+Here's the shape of the weekend, so you know where you are at any point:
 
 - **Friday evening, or Saturday morning — Chapter 4:** Pick one tool, set up your project in one place, and stop shopping for tools.
 - **Saturday, first two hours — Chapter 5:** Paste in your description, get a first working version, and test whether it saves.
